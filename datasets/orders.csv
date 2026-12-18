@@ -1,0 +1,1201 @@
+order_id,customer_id,order_date,status,payment_method,delivery_type
+500001,10054,2026-01-01 12:46:44,delivered,Bank kartasi,Topshirish punkti
+500002,10129,2026-01-01 13:58:25,Cancelled,Naqd (kuryerga),Kuryer
+500003,10238,2026-01-01 16:54:14,Delivered,Payme,Kuryer
+500004,10164,2026-01-02 23:05:36,Returned,Payme,Kuryer
+500005,10161,2026-01-03 22:06:30,Delivered,Payme,Kuryer
+500006,10316,04.01.2026,Delivered,Bank kartasi,Kuryer
+500007,10069,2026-01-04 17:46:02,Delivered,Click,Kuryer
+500008,10195,2026-01-04 22:33:46,Delivered,Payme,Kuryer
+500009,10234,2026-01-05 09:11:37,Delivered,Click,Topshirish punkti
+500010,10235,2026-01-05 14:47:16,Delivered,Click,Kuryer
+500011,10046,2026-01-05 23:30:13,Cancelled,Click,Kuryer
+500012,10161,2026-01-06 08:01:44,Delivered,Payme,Topshirish punkti
+500013,10090,2026-01-06 14:57:23,Delivered,Bank kartasi,Topshirish punkti
+500014,10061,2026-01-06 22:22:16,Delivered ,Uzum Nasiya,Kuryer
+500015,10103,2026-01-07 11:17:51,Delivered ,Payme,Topshirish punkti
+500016,10293,2026-01-07 12:39:09,Delivered,Payme,Kuryer
+500017,10141,2026-01-07 21:53:40,Delivered,Bank kartasi,Kuryer
+500018,10161,2026-01-08 14:52:32,Delivered,Bank kartasi,Topshirish punkti
+500019,10003,2026-01-08 16:31:39,Delivered,Payme,Kuryer
+500020,10271,2026-01-08 17:35:41,Canceled,Uzum Nasiya,Topshirish punkti
+500021,10146,2026-01-09 08:04:49,Delivered,Payme,Kuryer
+500022,10271,2026-01-10 18:45:56,Delivered,Payme,Kuryer
+500023,10267,2026-01-10 20:22:27,Delivered,Click,Kuryer
+500024,10292,2026-01-10 23:28:35,Delivered,Payme,Kuryer
+500025,10018,2026-01-11 23:09:51,Delivered,Naqd (kuryerga),Topshirish punkti
+500026,10112,2026-01-12 10:07:09,Delivered,Click,Topshirish punkti
+500027,10225,2026-01-12 15:15:13,Delivered,Naqd (kuryerga),Topshirish punkti
+500028,10195,2026-01-12 19:04:56,Cancelled,Uzum Nasiya,Kuryer
+500029,10177,2026-01-12 21:54:22,Delivered,Payme,Kuryer
+500030,10112,2026-01-13 09:22:22,Delivered,Payme,Kuryer
+500031,10129,2026-01-13 23:37:04,Cancelled,Click,Topshirish punkti
+500032,10313,2026-01-14 18:21:01,Returned,Payme,Topshirish punkti
+500033,10091,2026-01-15 13:07:38,Delivered,Uzum Nasiya,Topshirish punkti
+500034,10281,2026-01-15 18:41:43,Returned,Naqd (kuryerga),Kuryer
+500035,10225,2026-01-15 22:29:01,Delivered,Click,Topshirish punkti
+500036,10274,2026-01-16 15:48:43,Delivered,Uzum Nasiya,Kuryer
+500037,10101,2026-01-16 18:38:52,Delivered,Naqd (kuryerga),Kuryer
+500038,10218,2026-01-17 10:17:17,Delivered,Uzum Nasiya,Kuryer
+500039,10258,2026-01-17 19:45:36,Delivered,Naqd (kuryerga),Topshirish punkti
+500040,10064,2026-01-18 12:39:19,Delivered,Naqd (kuryerga),Kuryer
+500041,10117,2026-01-18 17:54:23,Delivered,Bank kartasi,Topshirish punkti
+500042,10022,2026-01-19 08:23:03,delivered,Payme,Kuryer
+500043,10077,2026-01-19 11:25:24,Delivered,Payme,Kuryer
+500044,10077,2026-01-19 13:13:03,Delivered,Uzum Nasiya,Kuryer
+500045,10164,2026-01-19 18:37:22,Delivered,Click,Topshirish punkti
+500046,10128,2026-01-19 19:40:49,Delivered,click,Kuryer
+500047,10054,2026-01-19 20:17:45,Delivered,Bank kartasi,Kuryer
+500048,10296,2026-01-20 13:24:42,Delivered,Naqd (kuryerga),Kuryer
+500049,10145,2026-01-20 13:47:54,Delivered,Uzum Nasiya,Topshirish punkti
+500050,10245,2026-01-21 15:12:23,cancelled,Click,Topshirish punkti
+500051,10143,2026-01-21 18:45:12,Delivered,Bank kartasi,Topshirish punkti
+500052,10161,2026-01-22 12:45:25,Returned,Naqd (kuryerga),Kuryer
+500053,10195,2026-01-22 13:13:43,Cancelled,Click,Kuryer
+500054,10225,2026-01-23 12:27:42,Delivered,Bank kartasi,Topshirish punkti
+500055,10274,2026-01-23 16:47:49,Delivered,Uzum Nasiya,Topshirish punkti
+500056,10056,2026-01-24 11:06:05,Delivered,UZUM NASIYA,Topshirish punkti
+500057,10187,2026-01-24 11:42:16,Delivered,Payme,Kuryer
+500058,10024,2026-01-24 14:39:28,Delivered,Click,Kuryer
+500059,10145,2026-01-24 15:18:28,Delivered,Click,Kuryer
+500060,10196,2026-01-24 18:06:07,Delivered,Bank kartasi,Kuryer
+500061,10311,2026-01-25 08:00:39,Delivered,Bank kartasi,Topshirish punkti
+500062,10264,2026-01-25 20:25:49,Delivered,Payme,Kuryer
+500063,10024,2026-01-25 22:42:43,Delivered,Naqd (kuryerga),Kuryer
+500064,10022,2026-01-26 09:29:50,Delivered,Click,Topshirish punkti
+500065,10073,2026-01-26 13:07:59,Delivered,Click,Topshirish punkti
+500066,10087,2026-01-27 22:52:06,Delivered,Naqd (kuryerga),Kuryer
+500067,10129,2026-01-28 10:47:04,Delivered,Click,Topshirish punkti
+500068,10235,2026-01-28 11:31:09,Delivered,Click,Kuryer
+500069,10141,2026-01-28 14:23:50,Returned,Click,Kuryer
+500070,10069,2026-01-28 15:52:10,Returned,Payme,Kuryer
+500071,10248,2026-01-28 21:15:25,Returned,Payme,Kuryer
+500072,10145,2026-01-29 09:42:43,Returned,Click,Topshirish punkti
+500073,10195,2026-01-29 10:44:56,Delivered,Click,Kuryer
+500074,10218,2026-01-29 17:26:38,Returned,Payme,Kuryer
+500075,10257,2026-01-30 10:28:00,Delivered,Payme,Kuryer
+500076,10003,2026-01-30 20:18:12,Delivered,,Kuryer
+500077,10037,2026-01-30 22:45:25,Returned,Naqd (kuryerga),Kuryer
+500078,10202,2026-01-31 11:23:46,Delivered,Payme,Kuryer
+500079,10008,2026-01-31 16:57:02,Delivered,Payme,Topshirish punkti
+500080,10082,2026-01-31 20:20:06,Delivered,Click,Topshirish punkti
+500081,10155,2026-01-31 21:04:51,Cancelled,Payme,Kuryer
+500082,10029,2026-02-01 14:02:10,Delivered,Click,Topshirish punkti
+500083,10269,2026-02-01 23:39:59,Delivered,Payme,Kuryer
+500084,10211,2026-02-02 13:22:36,Delivered,Click,Kuryer
+500085,10225,2026-02-02 19:52:01,Delivered,Naqd (kuryerga),Kuryer
+500086,10018,2026-02-03 08:24:28,Delivered,Payme,Topshirish punkti
+500087,10202,2026-02-04 13:38:40,Delivered,Payme,Kuryer
+500088,10161,2026-02-05 11:14:13,Delivered,Payme,Topshirish punkti
+500089,10225,2026-02-05 11:51:15,Returned,Payme,Kuryer
+500090,10127,2026-02-05 13:08:00,Delivered,Click,Kuryer
+500091,10218,2026-02-05 13:10:41,Delivered,Uzum Nasiya,Kuryer
+500092,10196,2026-02-06 16:52:07,Delivered,Click,Topshirish punkti
+500093,10225,2026-02-07 12:23:39,Delivered,Naqd (kuryerga),Topshirish punkti
+500094,10269,2026-02-07 19:45:34,Delivered,Payme,Kuryer
+500095,10061,2026-02-08 14:47:17,Cancelled,Click,Kuryer
+500096,10156,2026-02-08 15:25:38,Delivered,Payme,Topshirish punkti
+500097,10276,2026-02-08 22:42:28,Returned,Payme,Topshirish punkti
+500098,10278,2026-02-09 22:57:15,Delivered,Naqd (kuryerga),Topshirish punkti
+500099,10101,2026-02-09 23:04:08,Delivered,,Kuryer
+500100,10167,2026-02-10 14:02:24,Delivered,Uzum Nasiya,Topshirish punkti
+500101,10087,2026-02-11 09:27:19,Delivered,Payme,Kuryer
+500102,10273,2026-02-11 21:18:08,Canceled,Payme,Topshirish punkti
+500103,10021,2026-02-12 18:31:33,Delivered,Click,Kuryer
+500104,10155,2026-02-12 23:05:50,Delivered,Naqd (kuryerga),Topshirish punkti
+500105,10225,2026-02-13 10:18:43,Delivered,Payme,Kuryer
+500106,10068,2026-02-13 14:08:59,Returned,Click,Topshirish punkti
+500107,10077,2026-02-15 08:55:59,Delivered,payme,Topshirish punkti
+500108,10073,2026-02-15 18:06:11,Delivered,Bank kartasi,Topshirish punkti
+500109,10019,2026-02-15 23:13:12,Delivered,Payme,Kuryer
+500110,10225,2026-02-16 15:18:45,Delivered,Click,Kuryer
+500111,10304,2026-02-16 19:40:13,Delivered,Payme,Kuryer
+500112,10238,2026-02-17 12:04:07,Cancelled,Payme,Kuryer
+500113,10191,2026-02-17 15:27:08,Delivered,Payme,Kuryer
+500114,10073,2026-02-18 10:00:34,Cancelled,Naqd (kuryerga),Topshirish punkti
+500115,10161,2026-02-18 11:33:29,Cancelled,Payme,Topshirish punkti
+500116,10081,2026-02-18 15:49:58,Delivered,Payme,Topshirish punkti
+500117,10077,2026-02-18 21:17:11,Delivered,Payme,Kuryer
+500118,10064,2026-02-19 18:13:47,Returned,Click,Topshirish punkti
+500119,10195,2026-02-21 22:32:24,Delivered ,Click,Topshirish punkti
+500120,10222,2026-02-22 23:14:21,Delivered,Naqd (kuryerga),Topshirish punkti
+500121,10074,2026-02-23 20:38:31,Delivered,Click,Kuryer
+500122,10152,2026-02-23 21:24:05,Cancelled,Naqd (kuryerga),Topshirish punkti
+500123,10077,2026-02-23 21:34:42,Cancelled,Payme,Topshirish punkti
+500124,10164,2026-02-23 22:46:54,Delivered,Naqd (kuryerga),Topshirish punkti
+500125,10225,2026-02-24 12:23:09,Delivered,Click,Topshirish punkti
+500126,10008,2026-02-24 12:32:15,Delivered,Payme,Kuryer
+500127,10130,2026-02-24 12:34:46,Delivered,Bank kartasi,Topshirish punkti
+500128,10275,2026-02-24 15:37:29,Returned,Payme,Kuryer
+500129,10022,2026-02-24 20:04:40,Delivered,Payme,Kuryer
+500130,10141,2026-02-24 21:09:56,Delivered,Click,Topshirish punkti
+500131,10270,2026-02-25 16:10:26,Delivered,Click,Kuryer
+500132,10027,2026-02-25 16:14:09,Delivered,Bank kartasi,Topshirish punkti
+500133,10224,2026-02-25 18:56:36,Canceled,Uzum Nasiya,Kuryer
+500134,10130,2026-02-26 16:00:58,Delivered,Click,Kuryer
+500135,10032,2026-02-26 16:23:46,Cancelled,Naqd (kuryerga),Kuryer
+500136,10050,2026-02-27 11:27:19,Delivered,Click,Kuryer
+500137,10063,27.02.2026,Delivered,Payme,Kuryer
+500138,10164,2026-02-28 08:49:06,Delivered,Uzum Nasiya,Kuryer
+500139,10072,2026-02-28 10:43:29,Delivered,Payme,Topshirish punkti
+500140,10299,2026-02-28 17:30:44,returned,Payme,Topshirish punkti
+500141,10072,2026-02-28 17:49:10,Cancelled,Naqd (kuryerga),Kuryer
+500142,10177,2026-02-28 19:41:09,Delivered,Payme,Kuryer
+500143,10298,2026-02-28 20:54:50,Delivered,Uzum Nasiya,Kuryer
+500144,10152,2026-02-28 21:37:10,Delivered,Payme,Topshirish punkti
+500145,10264,2026-03-01 22:45:23,Delivered,Uzum Nasiya,Kuryer
+500146,10164,2026-03-01 23:55:19,Cancelled,Bank kartasi,Topshirish punkti
+500147,10284,2026-03-02 15:15:25,Delivered,Payme,Kuryer
+500148,10296,2026-03-02 15:38:50,Delivered,Click,Topshirish punkti
+500149,10073,2026-03-02 18:04:35,delivered,click,Topshirish punkti
+500150,10303,2026-03-02 19:54:49,Delivered,Naqd (kuryerga),Topshirish punkti
+500151,10195,2026-03-02 20:09:18,Returned,Bank kartasi,Topshirish punkti
+500152,10195,2026-03-02 23:22:17,Cancelled,Click,Kuryer
+500153,10202,2026-03-03 11:02:25,Cancelled,click,Topshirish punkti
+500154,10102,2026-03-03 16:01:03,Delivered,Payme,Topshirish punkti
+500155,10286,2026-03-03 18:35:28,Delivered,Uzum Nasiya,Topshirish punkti
+500156,10143,2026-03-03 19:25:53,Delivered,Naqd (kuryerga),Kuryer
+500157,10269,2026-03-03 22:05:22,Delivered,Uzum Nasiya,Kuryer
+500158,10084,2026-03-03 22:37:06,Delivered,Payme,Topshirish punkti
+500159,10019,2026-03-04 08:58:16,RETURNED,Bank kartasi,Kuryer
+500160,10272,2026-03-04 11:13:43,Delivered,Click,Topshirish punkti
+500161,10206,2026-03-04 11:50:33,Cancelled,Bank kartasi,Topshirish punkti
+500162,10284,2026-03-04 19:36:38,Delivered,Naqd (kuryerga),Kuryer
+500163,10021,2026-03-04 20:47:49,Delivered,Payme,Topshirish punkti
+500164,10234,2026-03-04 21:39:31,Delivered,Uzum Nasiya,Kuryer
+500165,10164,2026-03-05 14:50:40,Delivered,UZUM NASIYA,Topshirish punkti
+500166,10069,2026-03-05 15:05:19,Cancelled,Bank kartasi,Topshirish punkti
+500167,10303,2026-03-05 15:30:44,Delivered,Click,Topshirish punkti
+500168,10225,2026-03-05 20:39:33,Delivered,Click,Topshirish punkti
+500169,10095,2026-03-06 09:11:12,Delivered,Payme,Kuryer
+500170,10093,2026-03-06 13:39:40,Delivered,Payme,Topshirish punkti
+500171,10156,2026-03-07 17:57:26,Delivered,Naqd (kuryerga),Kuryer
+500172,10224,2026-03-07 21:56:51,Returned,click,Kuryer
+500173,10195,2026-03-09 10:51:22,Delivered,Click,Topshirish punkti
+500174,10037,2026-03-09 12:25:04,Delivered,Uzum Nasiya,Topshirish punkti
+500175,10311,2026-03-10 08:11:58,Delivered,Click,Kuryer
+500176,10195,2026-03-10 11:31:14,Returned,Naqd (kuryerga),Kuryer
+500177,10228,2026-03-10 15:30:03,Delivered,Payme,Kuryer
+500178,10263,2026-03-10 17:44:32,Delivered,Payme,Kuryer
+500179,10298,2026-03-11 10:17:52,Delivered,Payme,Topshirish punkti
+500180,10077,2026-03-11 16:53:46,Delivered,,Kuryer
+500181,10128,2026-03-11 19:42:37,Delivered,Click,Topshirish punkti
+500182,10235,2026-03-12 09:33:55,Delivered,Click,Kuryer
+500183,10076,2026-03-12 10:08:50,Delivered,Payme,Topshirish punkti
+500184,10151,2026-03-12 15:16:32,Delivered,Click,Kuryer
+500185,10263,2026-03-12 16:38:02,Cancelled,Click,Topshirish punkti
+500186,10022,2026-03-12 19:45:52,Returned,NAQD (KURYERGA),Kuryer
+500187,10161,2026-03-12 22:36:38,Delivered,Click,Topshirish punkti
+500188,10073,2026-03-13 08:24:05,Returned,Naqd (kuryerga),Kuryer
+500189,10277,2026-03-13 10:23:36,Delivered,Click,Topshirish punkti
+500190,10129,2026-03-13 11:23:05,Delivered,Payme,Kuryer
+500191,10059,2026-03-13 11:32:21,Returned,Naqd (kuryerga),Topshirish punkti
+500192,10161,2026-03-13 20:54:26,CANCELLED,Uzum Nasiya,Topshirish punkti
+500193,10101,2026-03-14 11:46:38,Delivered,Naqd (kuryerga),Topshirish punkti
+500194,10311,2026-03-14 13:07:06,Delivered,Payme,Kuryer
+500195,10068,2026-03-14 16:32:32,Delivered,Click,Topshirish punkti
+500196,10002,2026-03-15 08:50:22,Delivered,Bank kartasi,Topshirish punkti
+500197,10161,2026-03-15 16:36:56,Delivered,Click,Kuryer
+500198,10202,2026-03-15 17:51:20,RETURNED,Click,Topshirish punkti
+500199,10216,2026-03-16 09:41:03,Delivered,Uzum Nasiya,Kuryer
+500200,10211,2026-03-16 13:37:30,Delivered,Click,Topshirish punkti
+500201,10001,2026-03-16 17:20:45,Delivered,payme,Topshirish punkti
+500202,10021,2026-03-16 17:25:54,Cancelled,Payme,Kuryer
+500203,10270,2026-03-17 08:29:46,DELIVERED,Payme,Kuryer
+500204,10129,2026-03-17 19:00:37,Cancelled,Click,Kuryer
+500205,10180,2026-03-17 23:43:32,Delivered,Bank kartasi,Kuryer
+500206,10058,2026-03-18 09:22:58,Delivered,Uzum Nasiya,Kuryer
+500207,10166,2026-03-18 13:30:36,Returned,Payme,Topshirish punkti
+500208,10261,2026-03-18 15:04:35,delivered,Payme,Kuryer
+500209,10141,2026-03-18 15:17:03,Delivered,Payme,Kuryer
+500210,10129,2026-03-19 10:55:37,Cancelled,Click,Topshirish punkti
+500211,10307,2026-03-19 11:19:04,Delivered,Click,Topshirish punkti
+500212,10277,2026-03-19 15:12:36,Delivered,payme,Topshirish punkti
+500213,10012,2026-03-19 19:28:33,Delivered,Click,Topshirish punkti
+500214,10187,2026-03-20 12:08:04,delivered,Click,Kuryer
+500215,10155,2026-03-20 14:47:56,Delivered,Click,Kuryer
+500216,10050,2026-03-20 19:40:04,delivered,Click,Topshirish punkti
+500217,10008,2026-03-20 20:27:40,Delivered,payme,Kuryer
+500218,10063,2026-03-20 21:10:17,Delivered,Click,Kuryer
+500219,10276,2026-03-20 21:59:39,Delivered,payme,Kuryer
+500220,10101,2026-03-20 22:22:09,Cancelled,Click,Kuryer
+500221,10288,2026-03-21 18:53:08,Delivered,Click,Kuryer
+500222,10245,2026-03-22 13:51:16,Delivered,Bank kartasi,Kuryer
+500223,10008,2026-03-22 21:07:14,Cancelled,Payme,Topshirish punkti
+500224,10269,2026-03-22 21:46:46,Delivered,Click,Topshirish punkti
+500225,10087,2026-03-22 22:47:15,DELIVERED,Bank kartasi,Topshirish punkti
+500226,10162,2026-03-23 12:05:15,Delivered,Payme,Kuryer
+500227,10216,2026-03-23 13:26:25,Canceled,Click,Kuryer
+500228,10128,2026-03-23 18:24:37,Delivered,Payme,Kuryer
+500229,10155,2026-03-24 10:36:46,Delivered,Click,Topshirish punkti
+500230,10299,2026-03-24 17:03:02,Delivered,Click,Topshirish punkti
+500231,10255,2026-03-24 20:27:41,Delivered,Payme,Topshirish punkti
+500232,10084,2026-03-25 11:49:37,Cancelled,Naqd (kuryerga),Kuryer
+500233,10178,2026-03-25 17:11:01,Delivered,Naqd (kuryerga),Topshirish punkti
+500234,10083,2026-03-26 13:35:24,Delivered,Naqd (kuryerga),Topshirish punkti
+500235,10237,2026-03-26 14:42:16,Delivered,Click,Kuryer
+500236,10202,2026-03-26 19:09:06,Delivered,Bank kartasi,Kuryer
+500237,10293,2026-03-27 09:42:30,Delivered,Bank kartasi,Kuryer
+500238,10275,2026-03-27 22:44:01,Delivered,Payme,Kuryer
+500239,10072,2026-03-28 09:58:18,Delivered,Bank kartasi,Topshirish punkti
+500240,10083,2026-03-28 13:27:01,Delivered,Payme,Topshirish punkti
+500241,10083,2026-03-28 14:46:15,delivered,Naqd (kuryerga),Topshirish punkti
+500242,10202,2026-03-29 08:14:16,Delivered,Payme,Kuryer
+500243,10069,2026-03-29 16:00:22,Delivered,Click,Topshirish punkti
+500244,10181,2026-03-30 14:21:39,Delivered,Payme,Topshirish punkti
+500245,10265,2026-03-30 16:13:08,Delivered,Click,Kuryer
+500246,10169,2026-03-30 22:14:25,Delivered,Payme,Kuryer
+500247,10243,2026-03-31 14:33:07,Delivered,Naqd (kuryerga),Kuryer
+500248,10070,2026-03-31 20:15:14,Delivered,Uzum Nasiya,Topshirish punkti
+500249,10054,2026-04-01 08:59:04,Returned,Naqd (kuryerga),Kuryer
+500250,10294,2026-04-01 10:45:08,Cancelled,Click,Kuryer
+500251,10072,2026-04-01 14:34:48,Delivered,Payme,Topshirish punkti
+500252,10216,2026-04-01 23:24:11,Canceled,Payme,Topshirish punkti
+500253,10021,2026-04-02 19:58:47,Delivered,Payme,Topshirish punkti
+500254,10095,2026-04-03 12:26:13,Cancelled,Payme,Kuryer
+500255,10146,03.04.2026,Delivered,Bank kartasi,Topshirish punkti
+500256,10083,2026-04-03 18:47:40,Cancelled,click,Topshirish punkti
+500257,10018,2026-04-03 21:49:24,Delivered,,Kuryer
+500258,10083,2026-04-03 23:19:52,Delivered,Payme,Kuryer
+500259,10130,2026-04-04 09:12:09,Delivered,Uzum Nasiya,Kuryer
+500260,10311,2026-04-04 12:09:47,Delivered,Bank kartasi,Topshirish punkti
+500261,10195,2026-04-04 15:48:14,Delivered,Payme,Kuryer
+500262,10101,2026-04-04 16:38:16,Delivered,Click,Topshirish punkti
+500263,10278,2026-04-05 09:21:43,Delivered,Bank kartasi,Topshirish punkti
+500264,10166,2026-04-05 20:09:52,Delivered,Click,Topshirish punkti
+500265,10030,2026-04-06 14:34:02,Delivered,Uzum Nasiya,Kuryer
+500266,10319,2026-04-06 23:03:56,Delivered,Bank kartasi,Kuryer
+500267,10195,07.04.2026,Delivered ,Payme,Kuryer
+500268,10316,2026-04-07 17:14:13,Cancelled,Click,Kuryer
+500269,10054,2026-04-08 09:07:18,Delivered,Payme,Kuryer
+500270,10014,2026-04-08 12:10:30,Delivered,Click,Kuryer
+500271,10144,2026-04-08 18:21:21,Delivered,Click,Topshirish punkti
+500272,10019,2026-04-09 09:29:17,delivered,Click,Kuryer
+500273,10074,2026-04-09 23:24:27,Delivered,Payme,Topshirish punkti
+500274,10164,2026-04-09 23:46:19,Delivered,Payme,Topshirish punkti
+500275,10021,2026-04-10 20:55:53,Delivered,Bank kartasi,Topshirish punkti
+500276,10317,2026-04-11 14:22:39,Returned,Payme,Topshirish punkti
+500277,10009,2026-04-11 16:00:42,Delivered ,Uzum Nasiya,Topshirish punkti
+500278,10117,2026-04-11 17:13:14,Delivered,Click,Topshirish punkti
+500279,10239,2026-04-11 17:13:50,Delivered,Click,Topshirish punkti
+500280,10083,2026-04-11 22:37:40,Cancelled,Payme,Kuryer
+500281,10167,12.04.2026,Delivered,Click,Kuryer
+500282,10141,2026-04-12 11:26:47,Delivered,Click,Kuryer
+500283,10083,2026-04-12 18:09:00,Delivered,Click,Topshirish punkti
+500284,10083,2026-04-12 18:50:57,Delivered,Naqd (kuryerga),Topshirish punkti
+500285,10101,2026-04-12 20:54:48,Cancelled,Payme,Topshirish punkti
+500286,10312,2026-04-12 20:59:32,DELIVERED,Payme,Topshirish punkti
+500287,10318,2026-04-13 09:04:00,Delivered,Payme,Topshirish punkti
+500288,10069,2026-04-13 14:47:19,Cancelled,Naqd (kuryerga),Topshirish punkti
+500289,10085,2026-04-13 21:43:53,Delivered,Click,Kuryer
+500290,10032,2026-04-13 22:59:54,Delivered,Click,Topshirish punkti
+500291,10083,2026-04-14 08:51:23,delivered,Click,Topshirish punkti
+500292,10269,2026-04-14 09:44:44,Cancelled,Click,Kuryer
+500293,10077,14.04.2026,Delivered,Click,Topshirish punkti
+500294,10062,2026-04-14 13:54:39,Returned,Uzum Nasiya,Topshirish punkti
+500295,10032,2026-04-14 14:25:52,Delivered ,Bank kartasi,Kuryer
+500296,10255,2026-04-15 19:39:08,Delivered,Uzum Nasiya,Kuryer
+500297,10228,2026-04-15 20:37:28,Cancelled,Naqd (kuryerga),Kuryer
+500298,10051,2026-04-15 23:32:11,Cancelled,Payme,Kuryer
+500299,10009,2026-04-16 11:10:50,Returned,Uzum Nasiya,Topshirish punkti
+500300,10094,2026-04-16 17:15:02,Delivered,Uzum Nasiya,Kuryer
+500301,10069,2026-04-16 19:09:30,Delivered,Click,Topshirish punkti
+500302,10258,2026-04-17 10:03:46,Delivered,Payme,Topshirish punkti
+500303,10101,2026-04-17 12:52:35,Delivered,Naqd (kuryerga),Kuryer
+500304,10092,2026-04-17 14:33:09,Delivered,Payme,Kuryer
+500305,10069,2026-04-17 18:38:18,Delivered,Click,Kuryer
+500306,10245,2026-04-17 21:31:05,Delivered,Bank kartasi,Kuryer
+500307,10237,2026-04-18 10:01:17,Returned,Uzum Nasiya,Topshirish punkti
+500308,10148,2026-04-18 14:35:16,Returned,Click,Kuryer
+500309,10239,2026-04-18 15:40:44,Delivered,Click,Topshirish punkti
+500310,10145,2026-04-18 21:22:55,Cancelled,Payme,Kuryer
+500311,10238,2026-04-19 10:28:40,Delivered,Payme,Topshirish punkti
+500312,10095,2026-04-19 12:00:42,Cancelled,Click,Kuryer
+500313,10213,2026-04-19 13:05:42,Delivered,Click,Kuryer
+500314,10238,2026-04-19 16:20:53,Delivered,Click,Kuryer
+500315,10006,2026-04-19 22:07:13,Cancelled,Payme,Kuryer
+500316,10317,2026-04-20 10:25:11,Returned,Payme,Kuryer
+500317,10093,2026-04-20 13:45:15,Delivered,Payme,Kuryer
+500318,10156,2026-04-20 14:49:06,Delivered,,Kuryer
+500319,10224,2026-04-21 10:47:04,Delivered,Uzum Nasiya,Kuryer
+500320,10072,2026-04-21 22:44:17,Delivered,Bank kartasi,Topshirish punkti
+500321,10145,2026-04-22 08:06:23,Delivered,Uzum Nasiya,Kuryer
+500322,10159,2026-04-22 08:10:37,Delivered,Payme,Kuryer
+500323,10295,2026-04-22 15:40:42,Delivered,Click,Topshirish punkti
+500324,10294,2026-04-22 17:39:13,Cancelled,Click,Topshirish punkti
+500325,10257,2026-04-23 12:00:55,Delivered,Payme,Topshirish punkti
+500326,10311,2026-04-23 19:12:24,Cancelled,Click,Topshirish punkti
+500327,10141,2026-04-23 21:56:36,Delivered,Uzum Nasiya,Topshirish punkti
+500328,10265,2026-04-23 23:31:02,Delivered,Payme,Kuryer
+500329,10104,2026-04-24 11:26:13,Delivered,Bank kartasi,Kuryer
+500330,10185,2026-04-24 13:52:43,Delivered,Payme,Topshirish punkti
+500331,10295,2026-04-24 18:55:17,Delivered,Payme,Kuryer
+500332,10162,2026-04-25 09:53:07,Delivered,Click,Topshirish punkti
+500333,10269,2026-04-25 16:55:46,Delivered,Click,Kuryer
+500334,10161,2026-04-25 20:20:00,Delivered,Payme,Topshirish punkti
+500335,10019,2026-04-25 22:07:59,Delivered,Click,Kuryer
+500336,10161,2026-04-26 11:11:13,Delivered,Naqd (kuryerga),Kuryer
+500337,10242,26.04.2026,Delivered,Click,Kuryer
+500338,10141,2026-04-26 22:39:58,Delivered,Payme,Kuryer
+500339,10062,2026-04-27 14:37:42,Delivered,Naqd (kuryerga),Topshirish punkti
+500340,10083,2026-04-27 20:25:04,Delivered,Payme,Topshirish punkti
+500341,10277,2026-04-27 23:49:57,Delivered,Click,Topshirish punkti
+500342,10162,2026-04-28 20:46:02,Delivered,Uzum Nasiya,Kuryer
+500343,10112,2026-04-28 21:02:16,Delivered,Click,Kuryer
+500344,10304,2026-04-28 22:15:02,Delivered,Bank kartasi,Kuryer
+500345,10119,2026-04-28 23:27:42,Delivered,Uzum Nasiya,Topshirish punkti
+500346,10289,2026-04-29 10:01:59,Delivered,Naqd (kuryerga),Kuryer
+500347,10007,2026-04-29 11:05:21,Delivered,Uzum Nasiya,Kuryer
+500348,10027,2026-04-29 13:29:27,Delivered,Naqd (kuryerga),Topshirish punkti
+500349,10122,2026-04-29 14:06:44,Delivered,Bank kartasi,Kuryer
+500350,10117,2026-04-29 22:17:20,Delivered,Click,Kuryer
+500351,10051,2026-04-30 18:34:44,DELIVERED,Bank kartasi,Kuryer
+500352,10235,2026-05-01 08:16:47,Delivered,Bank kartasi,Kuryer
+500353,10083,2026-05-01 15:50:09,Delivered,Payme,Topshirish punkti
+500354,10112,2026-05-01 18:05:48,Delivered,Click,Topshirish punkti
+500355,10077,2026-05-02 08:12:59,Delivered,Bank kartasi,Kuryer
+500356,10278,2026-05-02 09:26:53,Delivered,Click,Kuryer
+500357,10226,2026-05-02 10:19:01,Delivered,Payme,Kuryer
+500358,10268,2026-05-02 12:03:47,Delivered,Bank kartasi,Kuryer
+500359,10141,2026-05-02 16:48:47,Delivered,Click,Kuryer
+500360,10319,2026-05-02 20:58:55,Delivered,Click,Kuryer
+500361,10265,2026-05-03 12:12:48,Delivered,Naqd (kuryerga),Kuryer
+500362,10226,2026-05-03 18:00:57,Cancelled,Click,Topshirish punkti
+500363,10161,2026-05-05 11:54:48,Delivered,Payme,Kuryer
+500364,10128,2026-05-05 14:28:13,Delivered,Bank kartasi,Kuryer
+500365,10225,2026-05-05 15:35:33,Delivered,Click,Kuryer
+500366,10064,2026-05-05 18:59:08,Delivered,Bank kartasi,Topshirish punkti
+500367,10037,2026-05-05 20:24:32,Delivered,Bank kartasi,Topshirish punkti
+500368,10067,2026-05-06 08:25:49,Delivered,Click,Topshirish punkti
+500369,10239,2026-05-06 20:55:11,Delivered,Payme,Topshirish punkti
+500370,10226,2026-05-06 21:43:04,Delivered,Payme,Topshirish punkti
+500371,10265,2026-05-07 15:24:10,Delivered,Bank kartasi,Kuryer
+500372,10072,2026-05-08 18:28:30,Delivered,Payme,Topshirish punkti
+500373,10193,2026-05-08 22:56:11,Delivered,Payme,Kuryer
+500374,10069,2026-05-08 23:38:55,Delivered ,Click,Kuryer
+500375,10185,2026-05-09 10:17:37,Delivered,Payme,Kuryer
+500376,10155,2026-05-09 14:39:39,Delivered,Click,Kuryer
+500377,10019,2026-05-09 20:23:56,DELIVERED,Uzum Nasiya,Kuryer
+500378,10006,2026-05-09 21:49:10,Delivered,Click,Topshirish punkti
+500379,10238,2026-05-10 10:07:43,Delivered,Naqd (kuryerga),Topshirish punkti
+500380,10161,2026-05-10 12:03:10,Delivered,Click,Topshirish punkti
+500381,10083,2026-05-10 20:26:56,Delivered,Naqd (kuryerga),Kuryer
+500382,10196,2026-05-10 22:58:06,Cancelled,Click,Topshirish punkti
+500383,10269,2026-05-10 23:15:20,Delivered,Click,Kuryer
+500384,10093,2026-05-11 08:28:04,Delivered,Payme,Kuryer
+500385,10008,2026-05-11 10:52:02,Delivered,payme,Kuryer
+500386,10201,2026-05-11 13:45:44,Delivered,Click,Topshirish punkti
+500387,10129,2026-05-11 14:09:37,Delivered,Click,Kuryer
+500388,10196,2026-05-11 16:34:28,delivered,Click,Topshirish punkti
+500389,10239,2026-05-11 17:59:41,Delivered,Bank kartasi,Topshirish punkti
+500390,10271,2026-05-12 22:29:46,Delivered,Click,Topshirish punkti
+500391,10072,2026-05-13 08:04:29,Delivered,Bank kartasi,Kuryer
+500392,10206,2026-05-13 12:44:50,Delivered,Click,Kuryer
+500393,10311,2026-05-13 13:28:03,Delivered,Click,Topshirish punkti
+500394,10215,2026-05-13 22:42:58,Cancelled,Bank kartasi,Kuryer
+500395,10153,2026-05-14 10:13:29,Delivered,Payme,Kuryer
+500396,10105,2026-05-14 15:10:47,Delivered,Payme,Topshirish punkti
+500397,10179,2026-05-14 23:40:11,Cancelled,Click,Topshirish punkti
+500398,10296,2026-05-15 08:21:23,Delivered,NAQD (KURYERGA),Kuryer
+500399,10269,2026-05-15 13:39:26,Delivered ,Payme,Topshirish punkti
+500400,10244,2026-05-15 20:02:54,CANCELLED,Payme,Kuryer
+500401,10098,2026-05-15 21:31:31,Cancelled,Naqd (kuryerga),Kuryer
+500402,10286,2026-05-16 10:37:08,Delivered,Uzum Nasiya,Kuryer
+500403,10145,2026-05-16 14:15:57,Delivered,Payme,Kuryer
+500404,10077,2026-05-16 18:22:22,Delivered,Payme,Kuryer
+500405,10073,2026-05-17 10:10:29,Delivered,Naqd (kuryerga),Topshirish punkti
+500406,10195,2026-05-17 12:38:28,Delivered,Payme,Kuryer
+500407,10118,2026-05-17 14:29:51,Delivered,Naqd (kuryerga),Kuryer
+500408,10185,2026-05-17 20:19:07,Delivered,Payme,Topshirish punkti
+500409,10280,2026-05-17 22:00:31,Delivered,Click,Kuryer
+500410,10083,2026-05-17 22:58:31,Returned,Payme,Topshirish punkti
+500411,10178,2026-05-17 23:50:20,Cancelled,Uzum Nasiya,Kuryer
+500412,10313,2026-05-18 13:04:57,Delivered,Naqd (kuryerga),Kuryer
+500413,10072,2026-05-18 18:57:31,Delivered,Payme,Kuryer
+500414,10027,2026-05-19 08:56:28,Cancelled ,Bank kartasi,Kuryer
+500415,10298,2026-05-19 09:04:53,Delivered,Bank kartasi,Topshirish punkti
+500416,10187,2026-05-19 16:53:18,Delivered,Click,Kuryer
+500417,10168,2026-05-19 17:32:05,Delivered,Naqd (kuryerga),Kuryer
+500418,10101,2026-05-19 22:37:05,Delivered,Payme,Kuryer
+500419,10049,2026-05-20 09:50:27,Delivered,Bank kartasi,Topshirish punkti
+500420,10161,2026-05-20 11:14:39,Delivered,Click,Kuryer
+500421,10196,2026-05-20 13:25:03,Delivered,click,Kuryer
+500422,10027,2026-05-20 13:40:56,Delivered,Click,Kuryer
+500423,10064,2026-05-20 20:26:15,Delivered,Payme,Topshirish punkti
+500424,10071,2026-05-21 10:02:57,Delivered ,Click,Kuryer
+500425,10019,2026-05-21 14:43:20,Delivered,BANK KARTASI,Kuryer
+500426,10293,2026-05-21 16:08:15,Returned,Payme,Topshirish punkti
+500427,10317,2026-05-21 16:46:09,Delivered,Naqd (kuryerga),Kuryer
+500428,10062,2026-05-21 19:13:38,Cancelled,Bank kartasi,Topshirish punkti
+500429,10284,2026-05-21 20:33:56,Delivered,Bank kartasi,Kuryer
+500430,10033,2026-05-21 23:45:55,Delivered,Bank kartasi,Topshirish punkti
+500431,10087,2026-05-22 09:21:37,delivered,Click,Kuryer
+500432,10318,2026-05-22 14:27:58,Cancelled,Click,Topshirish punkti
+500433,10128,2026-05-22 15:49:33,Delivered,Click,Kuryer
+500434,10128,2026-05-22 16:25:56,Delivered,Naqd (kuryerga),Topshirish punkti
+500435,10025,2026-05-22 19:14:56,Delivered,Naqd (kuryerga),Kuryer
+500436,10057,2026-05-23 12:41:34,Delivered,Payme,Kuryer
+500437,10271,2026-05-23 15:32:26,Delivered,Bank kartasi,Kuryer
+500438,10168,2026-05-23 23:44:55,Delivered,Bank kartasi,Topshirish punkti
+500439,10022,2026-05-24 08:10:00,Delivered ,Naqd (kuryerga),Topshirish punkti
+500440,10073,2026-05-24 14:42:09,Delivered,Payme,Kuryer
+500441,10265,2026-05-24 16:47:04,Delivered,Payme,Kuryer
+500442,10185,2026-05-24 17:31:50,DELIVERED,Click,Topshirish punkti
+500443,10311,2026-05-24 23:20:31,Delivered,Click,Kuryer
+500444,10071,2026-05-25 09:57:52,Delivered,Bank kartasi,Topshirish punkti
+500445,10258,2026-05-25 15:21:52,delivered,Bank kartasi,Kuryer
+500446,10083,2026-05-25 17:37:15,Canceled,Click,Kuryer
+500447,10317,2026-05-26 15:12:04,Delivered,,Kuryer
+500448,10145,2026-05-26 18:00:55,DELIVERED,Click,Topshirish punkti
+500449,10042,2026-05-26 19:52:52,Delivered,Bank kartasi,Kuryer
+500450,10061,2026-05-27 10:23:48,Cancelled,Bank kartasi,Kuryer
+500451,10189,2026-05-27 13:39:57,Returned,Click,Kuryer
+500452,10307,2026-05-27 15:53:45,delivered,Naqd (kuryerga),Topshirish punkti
+500453,10156,2026-05-27 20:49:39,Delivered,Click,Topshirish punkti
+500454,10083,2026-05-28 17:22:38,Delivered,Payme,Kuryer
+500455,10225,2026-05-28 19:00:05,Delivered,Bank kartasi,Kuryer
+500456,10064,2026-05-28 21:10:09,Delivered,Uzum Nasiya,Topshirish punkti
+500457,10161,2026-05-29 09:21:22,Cancelled,Click,Topshirish punkti
+500458,10148,2026-05-29 23:02:21,Cancelled,Click,Topshirish punkti
+500459,10037,2026-05-29 23:31:47,delivered,Naqd (kuryerga),Kuryer
+500460,10161,2026-05-30 09:11:33,Delivered,UZUM NASIYA,Kuryer
+500461,10151,2026-05-30 15:16:23,Delivered,Naqd (kuryerga),Kuryer
+500462,10195,2026-05-30 23:56:42,delivered,Payme,Topshirish punkti
+500463,10145,2026-05-31 12:16:10,Delivered,Uzum Nasiya,Kuryer
+500464,10062,2026-05-31 14:03:46,Delivered,Naqd (kuryerga),Topshirish punkti
+500465,10199,2026-05-31 18:31:45,Delivered,Uzum Nasiya,Topshirish punkti
+500466,10167,2026-05-31 19:18:16,Returned,Payme,Kuryer
+500467,10269,2026-05-31 22:57:36,Delivered,Click,Topshirish punkti
+500468,10277,2026-06-01 08:15:41,Delivered,Payme,Kuryer
+500469,10090,2026-06-01 14:50:51,Delivered,Uzum Nasiya,Kuryer
+500470,10317,2026-06-01 17:21:47,Delivered,Uzum Nasiya,Topshirish punkti
+500471,10083,2026-06-01 18:08:27,Delivered,Uzum Nasiya,Topshirish punkti
+500472,10029,2026-06-01 21:08:54,Delivered,Uzum Nasiya,Kuryer
+500473,10080,2026-06-01 21:37:29,Delivered,Naqd (kuryerga),Topshirish punkti
+500474,10264,2026-06-02 09:15:09,Returned,Payme,Topshirish punkti
+500475,10067,2026-06-02 09:30:26,Delivered,Click,Kuryer
+500476,10021,2026-06-02 19:52:35,Delivered,Bank kartasi,Kuryer
+500477,10054,2026-06-02 21:11:09,Delivered,Bank kartasi,Kuryer
+500478,10128,2026-06-03 09:10:54,Cancelled,Payme,Kuryer
+500479,10067,2026-06-03 10:24:13,Delivered,Uzum Nasiya,Kuryer
+500480,10073,2026-06-03 10:31:42,DELIVERED,Uzum Nasiya,Kuryer
+500481,10225,2026-06-03 15:02:15,Delivered ,Naqd (kuryerga),Topshirish punkti
+500482,10196,2026-06-03 18:18:44,Delivered,Payme,Kuryer
+500483,10264,2026-06-03 20:53:57,Delivered,Payme,Topshirish punkti
+500484,10053,2026-06-04 12:03:50,Delivered,Payme,Kuryer
+500485,10264,2026-06-04 12:30:19,Delivered,Click,Kuryer
+500486,10035,2026-06-04 14:16:37,Delivered,Uzum Nasiya,Kuryer
+500487,10161,2026-06-04 15:36:41,Delivered,Bank kartasi,Topshirish punkti
+500488,10019,2026-06-04 19:45:53,Delivered,Click,Kuryer
+500489,10145,05.06.2026,Delivered,Naqd (kuryerga),Kuryer
+500490,10231,2026-06-05 11:32:15,Delivered,Click,Topshirish punkti
+500491,10176,2026-06-05 12:09:22,Delivered,Payme,Topshirish punkti
+500492,10129,2026-06-05 13:40:23,Delivered,Uzum Nasiya,Topshirish punkti
+500493,10069,2026-06-05 14:32:19,Returned,Click,Topshirish punkti
+500494,10304,2026-06-05 23:27:15,Delivered,Payme,Kuryer
+500495,10225,2026-06-05 23:51:23,Returned,Click,Topshirish punkti
+500496,10072,2026-06-06 08:29:38,Delivered,Naqd (kuryerga),Kuryer
+500497,10277,2026-06-06 13:16:39,Delivered,Payme,Topshirish punkti
+500498,10145,2026-06-06 16:55:42,Delivered,Click,Kuryer
+500499,10235,2026-06-06 17:07:07,Delivered ,Payme,Kuryer
+500500,10155,2026-06-07 09:51:02,Delivered,Click,Kuryer
+500501,10279,2026-06-07 11:00:54,Delivered,Click,Topshirish punkti
+500502,10146,2026-06-07 18:46:19,Delivered,Payme,Topshirish punkti
+500503,10022,2026-06-07 19:34:11,Delivered,Payme,Topshirish punkti
+500504,10099,2026-06-08 08:54:13,Delivered,Click,Topshirish punkti
+500505,10270,2026-06-08 11:20:21,Delivered,Naqd (kuryerga),Kuryer
+500506,10162,2026-06-08 12:01:14,Cancelled,Naqd (kuryerga),Kuryer
+500507,10161,2026-06-08 12:53:59,Delivered,Payme,Kuryer
+500508,10079,2026-06-08 19:24:19,DELIVERED,Naqd (kuryerga),Topshirish punkti
+500509,10237,2026-06-08 21:37:59,Delivered,Click,Topshirish punkti
+500510,10216,2026-06-09 14:57:37,Delivered,Click,Topshirish punkti
+500511,10311,2026-06-09 21:47:28,Delivered,Payme,Kuryer
+500512,10041,2026-06-09 22:23:52,Delivered,Payme,Kuryer
+500513,10275,2026-06-10 09:35:53,Delivered,Bank kartasi,Kuryer
+500514,10036,2026-06-10 09:53:20,Delivered,Naqd (kuryerga),Kuryer
+500515,10096,2026-06-10 14:59:35,Delivered,click,Topshirish punkti
+500516,10117,2026-06-10 18:46:57,Cancelled,Click,Topshirish punkti
+500517,10162,2026-06-10 22:23:12,Delivered,Uzum Nasiya,Topshirish punkti
+500518,10265,2026-06-11 11:05:44,Delivered,Click,Topshirish punkti
+500519,10230,2026-06-11 12:29:38,Delivered,Click,Topshirish punkti
+500520,10317,2026-06-12 11:44:46,Delivered,,Kuryer
+500521,10076,12.06.2026,Cancelled,Payme,Topshirish punkti
+500522,10270,12.06.2026,Delivered,Bank kartasi,Kuryer
+500523,10161,2026-06-12 23:14:53,Cancelled,Uzum Nasiya,Topshirish punkti
+500524,10073,2026-06-12 23:51:00,Delivered,Payme,Topshirish punkti
+500525,10101,2026-06-13 08:24:17,Delivered,Click,Kuryer
+500526,10073,2026-06-13 09:46:21,Delivered,Click,Topshirish punkti
+500527,10112,2026-06-13 12:54:39,DELIVERED,Payme,Kuryer
+500528,10258,2026-06-13 14:52:07,Delivered,payme,Topshirish punkti
+500529,10104,2026-06-13 21:39:37,Delivered,Click,Kuryer
+500530,10215,2026-06-14 11:39:27,Delivered,Payme,Topshirish punkti
+500531,10225,2026-06-14 11:43:05,Delivered,Payme,Kuryer
+500532,10143,2026-06-14 14:54:01,Cancelled,Click,Kuryer
+500533,10072,2026-06-14 17:29:01,Delivered,Uzum Nasiya,Kuryer
+500534,10023,2026-06-14 19:13:39,Delivered,payme,Kuryer
+500535,10069,2026-06-14 22:41:09,Delivered,Click,Topshirish punkti
+500536,10034,2026-06-14 23:54:26,Delivered,Click,Kuryer
+500537,10125,2026-06-15 09:12:21,Delivered,Uzum Nasiya,Topshirish punkti
+500538,10252,2026-06-15 15:03:05,Returned,Click,Kuryer
+500539,10301,2026-06-15 16:52:05,Canceled,payme,Topshirish punkti
+500540,10231,2026-06-15 17:27:32,Delivered,Bank kartasi,Kuryer
+500541,10279,2026-06-15 17:28:57,Delivered,Payme,Kuryer
+500542,10228,2026-06-15 22:28:41,Canceled,Click,Kuryer
+500543,10264,2026-06-15 22:46:39,Returned,Bank kartasi,Topshirish punkti
+500544,10019,2026-06-16 10:49:05,Delivered,Uzum Nasiya,Kuryer
+500545,10101,2026-06-17 11:51:41,Returned,Click,Kuryer
+500546,10030,2026-06-17 12:24:33,Delivered,Naqd (kuryerga),Topshirish punkti
+500547,10208,2026-06-17 17:39:56,Delivered,Bank kartasi,Kuryer
+500548,10302,2026-06-17 23:13:40,Cancelled,Click,Topshirish punkti
+500549,10225,2026-06-20 10:16:02,Delivered,Click,Kuryer
+500550,10183,2026-06-20 16:03:01,delivered,Bank kartasi,Topshirish punkti
+500551,10069,2026-06-20 18:04:04,Delivered,Click,Kuryer
+500552,10237,2026-06-20 22:05:25,Delivered,Click,Topshirish punkti
+500553,10129,2026-06-21 09:37:13,Delivered,Click,Kuryer
+500554,10161,2026-06-21 10:16:47,Returned,Payme,Topshirish punkti
+500555,10144,2026-06-21 10:36:18,Delivered,Click,Kuryer
+500556,10270,2026-06-21 16:50:26,Delivered,Uzum Nasiya,Kuryer
+500557,10148,2026-06-21 19:34:07,Delivered,Payme,Kuryer
+500558,10083,2026-06-21 21:00:31,Delivered,Click,Kuryer
+500559,10259,2026-06-21 23:50:00,Cancelled,Payme,Kuryer
+500560,10192,2026-06-22 11:56:28,DELIVERED,Naqd (kuryerga),Kuryer
+500561,10318,2026-06-22 13:04:30,Returned,Payme,Kuryer
+500562,10033,2026-06-22 13:43:18,Returned,Bank kartasi,Kuryer
+500563,10091,2026-06-22 13:58:48,Delivered,Bank kartasi,Topshirish punkti
+500564,10192,2026-06-22 17:09:45,Cancelled,Payme,Kuryer
+500565,10021,2026-06-22 20:07:08,Delivered,Naqd (kuryerga),Kuryer
+500566,10094,2026-06-23 13:22:39,Delivered,Uzum Nasiya,Topshirish punkti
+500567,10222,2026-06-23 15:50:40,Returned,Bank kartasi,Topshirish punkti
+500568,10309,2026-06-23 16:32:50,Delivered,Bank kartasi,Kuryer
+500569,10202,2026-06-23 19:27:38,Delivered,Payme,Kuryer
+500570,10083,2026-06-23 22:55:10,Delivered ,Bank kartasi,Kuryer
+500571,10278,2026-06-24 10:43:52,Delivered,Click,Kuryer
+500572,10281,2026-06-24 14:55:10,Delivered ,Click,Kuryer
+500573,10245,2026-06-24 18:42:57,CANCELLED,Payme,Kuryer
+500574,10022,2026-06-24 19:46:48,Delivered,Naqd (kuryerga),Kuryer
+500575,10022,2026-06-24 19:59:47,DELIVERED,Uzum Nasiya,Topshirish punkti
+500576,10148,2026-06-24 20:12:11,Delivered,Payme,Kuryer
+500577,10142,2026-06-25 11:21:19,Delivered,Payme,Topshirish punkti
+500578,10080,2026-06-25 11:43:19,Delivered,Click,Kuryer
+500579,10061,2026-06-25 21:46:57,Delivered,Payme,Topshirish punkti
+500580,10277,2026-06-26 19:19:29,DELIVERED,Payme,Kuryer
+500581,10095,2026-06-26 19:24:59,Delivered,Uzum Nasiya,Kuryer
+500582,10038,2026-06-26 20:41:38,Delivered,Uzum Nasiya,Topshirish punkti
+500583,10155,2026-06-26 21:49:06,Delivered,Payme,Kuryer
+500584,10225,2026-06-26 22:26:47,Delivered,Click,Topshirish punkti
+500585,10270,2026-06-27 14:55:53,Delivered,Payme,Topshirish punkti
+500586,10195,2026-06-27 22:11:02,Delivered,Uzum Nasiya,Kuryer
+500587,10282,2026-06-27 22:31:44,Delivered,Payme,Topshirish punkti
+500588,10283,2026-06-28 22:49:48,Delivered,Click,Kuryer
+500589,10006,2026-06-28 23:47:32,Delivered,Payme,Topshirish punkti
+500590,10064,2026-06-29 11:59:48,Cancelled,Payme,Kuryer
+500591,10270,2026-06-29 15:24:13,Delivered,Uzum Nasiya,Kuryer
+500592,10158,2026-06-29 16:40:06,Delivered,Payme,Topshirish punkti
+500593,10073,2026-06-29 16:51:30,Delivered,Naqd (kuryerga),Topshirish punkti
+500594,10143,2026-06-29 20:12:27,Delivered,Naqd (kuryerga),Topshirish punkti
+500595,10296,2026-06-29 23:28:36,Delivered,Click,Topshirish punkti
+500596,10062,2026-06-30 09:02:06,Delivered,Bank kartasi,Topshirish punkti
+500597,10119,2026-06-30 12:08:31,Delivered,Naqd (kuryerga),Topshirish punkti
+500598,10277,2026-06-30 15:05:45,RETURNED,Payme,Topshirish punkti
+500599,10069,2026-07-01 08:45:53,Delivered,Click,Kuryer
+500600,10311,2026-07-01 09:02:10,Cancelled,Click,Kuryer
+500601,10311,2026-07-01 09:49:24,Cancelled,Click,Topshirish punkti
+500602,10192,2026-07-01 12:13:09,Delivered,Naqd (kuryerga),Kuryer
+500603,10264,2026-07-02 12:41:29,Delivered,Click,Kuryer
+500604,10145,2026-07-02 15:22:39,Delivered,Payme,Kuryer
+500605,10064,2026-07-02 15:42:52,Delivered,Payme,Topshirish punkti
+500606,10181,2026-07-03 12:38:25,Delivered,Click,Topshirish punkti
+500607,10118,2026-07-03 16:28:08,Returned,Uzum Nasiya,Kuryer
+500608,10083,2026-07-03 17:49:10,Returned,Click,Kuryer
+500609,10311,2026-07-04 09:50:27,Delivered,Bank kartasi,Kuryer
+500610,10137,2026-07-04 17:56:28,Delivered,Click,Kuryer
+500611,10269,2026-07-04 19:28:14,Delivered,Bank kartasi,Topshirish punkti
+500612,10054,2026-07-04 20:45:16,Delivered,payme,Kuryer
+500613,10048,2026-07-04 21:00:03,Delivered,Payme,Kuryer
+500614,10269,2026-07-04 23:23:54,Delivered,Click,Kuryer
+500615,10130,2026-07-05 13:26:42,Delivered,Payme,Topshirish punkti
+500616,10225,2026-07-05 14:54:00,Canceled,Click,Kuryer
+500617,10165,2026-07-05 17:10:33,Delivered,Click,Kuryer
+500618,10131,2026-07-06 08:21:30,Cancelled,Click,Topshirish punkti
+500619,10077,2026-07-06 08:40:14,Delivered,Click,Kuryer
+500620,10128,2026-07-06 11:23:21,Delivered,Uzum Nasiya,Kuryer
+500621,10119,2026-07-06 17:30:53,Delivered,Click,Kuryer
+500622,10192,2026-07-06 17:41:13,Delivered,Click,Kuryer
+500623,10265,2026-07-07 10:58:06,Delivered,Click,Kuryer
+500624,10031,2026-07-07 12:19:06,Delivered,Uzum Nasiya,Kuryer
+500625,10191,2026-07-07 15:38:58,Delivered,Payme,Kuryer
+500626,10222,2026-07-07 18:29:41,returned,Payme,Kuryer
+500627,10005,2026-07-08 14:26:48,Delivered,Click,Topshirish punkti
+500628,10083,2026-07-08 20:10:31,Delivered,Click,Kuryer
+500629,10192,2026-07-08 21:32:55,Delivered,Uzum Nasiya,Kuryer
+500630,10084,2026-07-08 23:37:53,Delivered,Naqd (kuryerga),Kuryer
+500631,10112,2026-07-09 10:09:48,Cancelled,Naqd (kuryerga),Kuryer
+500632,10296,2026-07-09 10:20:22,Returned,Bank kartasi,Topshirish punkti
+500633,10095,2026-07-09 12:24:29,Cancelled,,Kuryer
+500634,10223,2026-07-09 17:18:43,Delivered,,Kuryer
+500635,10107,2026-07-09 18:21:44,Delivered,Click,Kuryer
+500636,10101,09.07.2026,Delivered,Click,Kuryer
+500637,10195,2026-07-10 13:04:59,Delivered,payme,Topshirish punkti
+500638,10129,2026-07-10 19:20:46,Delivered,Payme,Kuryer
+500639,10276,2026-07-11 23:01:18,Delivered,Bank kartasi,Kuryer
+500640,10107,2026-07-11 23:11:28,Delivered,,Kuryer
+500641,10229,2026-07-12 10:32:26,Delivered,Payme,Kuryer
+500642,10131,2026-07-12 16:13:08,Delivered,Uzum Nasiya,Kuryer
+500643,10119,2026-07-12 16:21:15,Delivered,Click,Topshirish punkti
+500644,10190,2026-07-12 16:44:42,CANCELLED,Payme,Topshirish punkti
+500645,10022,2026-07-12 19:40:33,Delivered,Naqd (kuryerga),Topshirish punkti
+500646,10252,2026-07-13 13:37:50,Delivered,Uzum Nasiya,Topshirish punkti
+500647,10155,2026-07-13 15:14:23,Delivered,Uzum Nasiya,Kuryer
+500648,10240,2026-07-13 15:33:10,Delivered,Bank kartasi,Kuryer
+500649,10107,2026-07-13 16:02:17,Delivered,Payme,Kuryer
+500650,10007,2026-07-13 23:03:16,Delivered,Bank kartasi,Kuryer
+500651,10008,2026-07-13 23:52:32,Delivered,Click,Kuryer
+500652,10119,2026-07-14 09:21:36,Delivered,Naqd (kuryerga),Topshirish punkti
+500653,10083,2026-07-14 09:52:35,Delivered,Bank kartasi,Topshirish punkti
+500654,10165,2026-07-14 14:43:20,Delivered,,Kuryer
+500655,10208,2026-07-14 15:41:15,Delivered,Click,Kuryer
+500656,10042,2026-07-14 18:36:01,Delivered,Payme,Topshirish punkti
+500657,10192,2026-07-14 19:49:43,Delivered,Uzum Nasiya,Topshirish punkti
+500658,10083,2026-07-14 20:15:22,Delivered,Click,Topshirish punkti
+500659,10034,2026-07-14 22:31:22,Delivered,Payme,Topshirish punkti
+500660,10192,2026-07-15 11:52:56,Delivered ,Payme,Kuryer
+500661,10030,2026-07-15 17:02:17,Returned,Click,Kuryer
+500662,10161,2026-07-15 21:35:45,Delivered,Uzum Nasiya,Topshirish punkti
+500663,10185,2026-07-16 09:58:43,Delivered,Click,Topshirish punkti
+500664,10115,2026-07-16 18:52:02,Delivered,Click,Kuryer
+500665,10162,2026-07-17 09:14:17,Delivered,Uzum Nasiya,Kuryer
+500666,10070,2026-07-17 11:53:50,Delivered,Payme,Kuryer
+500667,10026,2026-07-17 12:47:10,Delivered,Uzum Nasiya,Kuryer
+500668,10071,2026-07-17 18:10:40,DELIVERED,Naqd (kuryerga),Topshirish punkti
+500669,10083,2026-07-17 22:31:38,Returned,Click,Topshirish punkti
+500670,10192,2026-07-17 23:35:54,Delivered,Bank kartasi,Topshirish punkti
+500671,10060,2026-07-18 08:55:50,Delivered,Payme,Topshirish punkti
+500672,10308,2026-07-18 09:17:22,Cancelled,Naqd (kuryerga),Kuryer
+500673,10215,2026-07-18 10:58:31,Delivered,Naqd (kuryerga),Kuryer
+500674,10192,2026-07-18 11:43:36,Delivered,Payme,Kuryer
+500675,10192,2026-07-18 14:49:55,Delivered,Bank kartasi,Topshirish punkti
+500676,10037,2026-07-18 16:14:05,Cancelled,Bank kartasi,Kuryer
+500677,10030,2026-07-19 09:51:47,DELIVERED,Uzum Nasiya,Kuryer
+500678,10022,2026-07-19 10:43:14,Delivered,Bank kartasi,Kuryer
+500679,10208,2026-07-19 13:42:56,Delivered,Click,Topshirish punkti
+500680,10311,2026-07-19 16:10:05,Delivered,Click,Topshirish punkti
+500681,10153,2026-07-19 17:20:50,Cancelled,Payme,Kuryer
+500682,10305,2026-07-19 20:07:57,Delivered,Click,Kuryer
+500683,10141,2026-07-19 22:50:39,Delivered,Click,Topshirish punkti
+500684,10312,2026-07-19 23:27:02,Delivered,Naqd (kuryerga),Kuryer
+500685,10176,2026-07-20 10:14:11,Delivered,Uzum Nasiya,Topshirish punkti
+500686,10072,2026-07-20 10:18:35,Delivered,Click,Kuryer
+500687,10301,2026-07-20 13:37:03,delivered,Uzum Nasiya,Topshirish punkti
+500688,10227,2026-07-20 14:00:03,Delivered,Uzum Nasiya,Kuryer
+500689,10225,2026-07-20 22:12:46,Cancelled,Click,Kuryer
+500690,10067,2026-07-21 10:46:49,cancelled,Bank kartasi,Kuryer
+500691,10226,2026-07-21 22:43:32,Delivered,Payme,Kuryer
+500692,10156,2026-07-22 09:53:34,Delivered,Uzum Nasiya,Kuryer
+500693,10263,2026-07-22 12:26:09,Delivered,Bank kartasi,Kuryer
+500694,10027,2026-07-22 13:58:57,Delivered,Naqd (kuryerga),Kuryer
+500695,10195,2026-07-22 19:35:56,Delivered,Click,Kuryer
+500696,10067,2026-07-22 19:57:58,Returned,Payme,Kuryer
+500697,10158,2026-07-22 21:43:34,Delivered,,Kuryer
+500698,10270,2026-07-22 22:21:14,Delivered,Payme,Topshirish punkti
+500699,10119,2026-07-22 22:47:58,Delivered,Naqd (kuryerga),Topshirish punkti
+500700,10235,2026-07-23 08:23:51,delivered,Payme,Kuryer
+500701,10192,2026-07-23 08:31:10,Cancelled,Naqd (kuryerga),Topshirish punkti
+500702,10117,2026-07-23 14:58:50,Cancelled,Click,Kuryer
+500703,10268,2026-07-23 15:14:03,Delivered,Payme,Kuryer
+500704,10256,2026-07-23 16:27:19,Delivered,Naqd (kuryerga),Kuryer
+500705,10245,2026-07-23 18:02:27,Cancelled,Payme,Kuryer
+500706,10083,2026-07-24 08:54:44,Canceled,Click,Kuryer
+500707,10023,2026-07-24 10:04:32,Delivered,Bank kartasi,Kuryer
+500708,10131,2026-07-24 14:15:40,Delivered,Payme,Kuryer
+500709,10107,2026-07-24 17:46:27,Delivered,Uzum Nasiya,Topshirish punkti
+500710,10146,2026-07-24 19:55:28,Cancelled,Bank kartasi,Topshirish punkti
+500711,10107,2026-07-24 20:45:26,Delivered,Uzum Nasiya,Kuryer
+500712,10099,2026-07-24 22:06:51,Cancelled,Click,Topshirish punkti
+500713,10019,2026-07-24 22:34:51,Delivered,Payme,Kuryer
+500714,10161,2026-07-24 23:41:59,Delivered,Naqd (kuryerga),Topshirish punkti
+500715,10044,2026-07-25 13:16:18,Delivered,Payme,Topshirish punkti
+500716,10129,2026-07-25 15:11:05,Delivered,Click,Topshirish punkti
+500717,10008,2026-07-25 17:23:15,Cancelled,Naqd (kuryerga),Kuryer
+500718,10222,2026-07-25 18:23:14,Delivered,Payme,Kuryer
+500719,10098,2026-07-25 19:49:30,Delivered,Click,Kuryer
+500720,10042,2026-07-25 21:45:08,Delivered,Uzum Nasiya,Kuryer
+500721,10161,2026-07-26 10:14:58,delivered,Uzum Nasiya,Kuryer
+500722,10265,2026-07-26 11:17:01,Delivered,Naqd (kuryerga),Topshirish punkti
+500723,10269,2026-07-26 13:05:59,Delivered,Bank kartasi,Kuryer
+500724,10059,2026-07-26 15:21:15,Delivered,Naqd (kuryerga),Kuryer
+500725,10268,2026-07-27 17:19:29,cancelled,Payme,Topshirish punkti
+500726,10239,2026-07-27 22:23:09,Delivered,Click,Topshirish punkti
+500727,10081,2026-07-28 09:49:04,Delivered,Naqd (kuryerga),Topshirish punkti
+500728,10032,2026-07-28 10:24:09,Delivered,Naqd (kuryerga),Kuryer
+500729,10130,2026-07-28 14:12:20,Delivered,Payme,Kuryer
+500730,10166,2026-07-28 17:29:56,Delivered,Click,Topshirish punkti
+500731,10067,2026-07-28 17:51:34,Delivered,Bank kartasi,Kuryer
+500732,10032,2026-07-28 17:52:09,Cancelled,Naqd (kuryerga),Topshirish punkti
+500733,10129,2026-07-28 23:38:02,Delivered,Click,Kuryer
+500734,10059,2026-07-29 10:18:42,Delivered,Click,Topshirish punkti
+500735,10072,2026-07-29 14:32:28,Delivered,Payme,Topshirish punkti
+500736,10311,2026-07-29 16:56:39,Returned,Payme,Kuryer
+500737,10107,2026-07-29 22:58:48,Delivered,Click,Topshirish punkti
+500738,10049,2026-07-29 22:59:18,Delivered,Click,Kuryer
+500739,10044,2026-07-29 23:52:32,Delivered,Uzum Nasiya,Kuryer
+500740,10235,2026-07-30 11:33:12,delivered,Click,Kuryer
+500741,10304,2026-07-30 12:28:46,Cancelled,Payme,Kuryer
+500742,10069,2026-07-30 14:05:41,Delivered,Click,Kuryer
+500743,10069,2026-07-30 14:42:19,Delivered,Click,Kuryer
+500744,10052,2026-07-30 19:43:49,DELIVERED,Payme,Kuryer
+500745,10073,2026-07-30 19:57:16,Delivered,Uzum Nasiya,Kuryer
+500746,10225,2026-07-30 23:17:44,Returned,Payme,Topshirish punkti
+500747,10107,2026-07-31 08:10:12,delivered,payme,Kuryer
+500748,10264,2026-07-31 10:01:50,Delivered,Payme,Kuryer
+500749,10192,2026-07-31 14:52:35,Delivered,Naqd (kuryerga),Kuryer
+500750,10041,2026-07-31 17:58:01,Cancelled,Naqd (kuryerga),Kuryer
+500751,10161,2026-07-31 18:48:33,Delivered,Click,Kuryer
+500752,10083,2026-08-01 10:36:15,Delivered,Bank kartasi,Kuryer
+500753,10131,2026-08-01 11:24:41,Delivered,Click,Topshirish punkti
+500754,10071,2026-08-01 17:49:36,Delivered,Click,Kuryer
+500755,10104,2026-08-01 18:14:46,Delivered,Click,Kuryer
+500756,10061,2026-08-01 18:40:22,Delivered,Bank kartasi,Kuryer
+500757,10164,2026-08-01 19:38:09,Cancelled,Uzum Nasiya,Topshirish punkti
+500758,10211,2026-08-01 20:37:06,Delivered,click,Kuryer
+500759,10083,2026-08-02 10:03:12,Delivered,Click,Kuryer
+500760,10129,2026-08-02 10:10:03,Delivered,Payme,Kuryer
+500761,10188,2026-08-02 10:11:14,CANCELLED,Payme,Kuryer
+500762,10019,2026-08-02 14:49:55,Delivered ,Click,Topshirish punkti
+500763,10072,2026-08-02 15:12:28,Delivered,Click,Topshirish punkti
+500764,10196,2026-08-02 15:46:36,Cancelled,Uzum Nasiya,Kuryer
+500765,10299,2026-08-02 15:48:05,Cancelled,Payme,Kuryer
+500766,10244,02.08.2026,Delivered,Uzum Nasiya,Topshirish punkti
+500767,10019,2026-08-02 20:39:48,Cancelled,Payme,Kuryer
+500768,10196,2026-08-02 20:51:44,Delivered,Payme,Kuryer
+500769,10026,2026-08-03 08:16:26,Delivered,Click,Kuryer
+500770,10186,2026-08-03 13:08:20,Returned,Click,Topshirish punkti
+500771,10243,2026-08-03 19:42:34,delivered,Payme,Kuryer
+500772,10107,2026-08-03 21:35:49,Delivered,Uzum Nasiya,Kuryer
+500773,10192,2026-08-04 18:01:18,Delivered,Payme,Topshirish punkti
+500774,10158,2026-08-04 22:23:14,Cancelled,Naqd (kuryerga),Kuryer
+500775,10038,04.08.2026,Delivered,Payme,Topshirish punkti
+500776,10101,2026-08-04 23:58:20,delivered,Payme,Kuryer
+500777,10155,2026-08-05 08:24:02,Delivered,Uzum Nasiya,Kuryer
+500778,10189,2026-08-05 15:14:12,Delivered,,Kuryer
+500779,10026,2026-08-06 08:15:04,Cancelled,Click,Topshirish punkti
+500780,10044,2026-08-06 11:18:44,Delivered,Naqd (kuryerga),Topshirish punkti
+500781,10174,2026-08-06 13:47:12,Delivered,Click,Kuryer
+500782,10101,06.08.2026,Delivered,Payme,Kuryer
+500783,10192,2026-08-06 18:56:37,DELIVERED,Payme,Topshirish punkti
+500784,10054,2026-08-06 21:10:32,Delivered,Naqd (kuryerga),Topshirish punkti
+500785,10226,2026-08-06 23:17:07,Returned,Payme,Topshirish punkti
+500786,10161,2026-08-07 09:02:27,Delivered,Payme,Topshirish punkti
+500787,10226,2026-08-07 10:29:50,Delivered,Bank kartasi,Kuryer
+500788,10152,2026-08-07 12:42:41,DELIVERED,Bank kartasi,Topshirish punkti
+500789,10077,2026-08-07 16:07:37,Delivered,Click,Topshirish punkti
+500790,10145,2026-08-07 16:21:02,Delivered,Click,Topshirish punkti
+500791,10311,07.08.2026,Delivered,Bank kartasi,Topshirish punkti
+500792,10192,2026-08-07 17:19:26,Delivered,Bank kartasi,Topshirish punkti
+500793,10161,2026-08-07 21:57:27,Delivered,Click,Topshirish punkti
+500794,10073,2026-08-07 23:22:48,DELIVERED,Click,Kuryer
+500795,10083,2026-08-08 13:16:33,Returned,Click,Kuryer
+500796,10129,2026-08-08 17:59:13,Delivered,Payme,Topshirish punkti
+500797,10007,2026-08-09 12:45:22,Delivered,Payme,Topshirish punkti
+500798,10152,2026-08-09 18:45:05,Delivered,Naqd (kuryerga),Topshirish punkti
+500799,10192,2026-08-09 20:04:35,Delivered,Payme,Topshirish punkti
+500800,10247,2026-08-09 22:26:58,Delivered,Naqd (kuryerga),Kuryer
+500801,10277,2026-08-09 22:45:33,Delivered,Uzum Nasiya,Topshirish punkti
+500802,10202,2026-08-09 23:32:14,Delivered,Naqd (kuryerga),Topshirish punkti
+500803,10174,2026-08-10 13:18:05,delivered,click,Kuryer
+500804,10020,2026-08-10 21:47:05,Delivered,Payme,Topshirish punkti
+500805,10158,2026-08-10 22:55:28,Delivered,Click,Kuryer
+500806,10069,2026-08-11 08:52:28,Delivered,Click,Kuryer
+500807,10027,2026-08-11 11:18:18,Delivered,Click,Topshirish punkti
+500808,10048,2026-08-11 11:32:20,Cancelled,Payme,Kuryer
+500809,10289,2026-08-11 14:45:12,Delivered,NAQD (KURYERGA),Kuryer
+500810,10245,2026-08-11 15:37:13,Delivered,Naqd (kuryerga),Kuryer
+500811,10298,2026-08-11 15:42:17,delivered,Uzum Nasiya,Kuryer
+500812,10269,2026-08-11 18:53:15,Delivered,Bank kartasi,Kuryer
+500813,10032,2026-08-12 08:59:23,Delivered,NAQD (KURYERGA),Kuryer
+500814,10192,2026-08-12 18:56:00,Delivered,Payme,Kuryer
+500815,10200,2026-08-12 19:20:47,Cancelled,Payme,Topshirish punkti
+500816,10188,2026-08-12 23:34:20,Cancelled,Click,Kuryer
+500817,10143,2026-08-13 15:32:28,Delivered,Bank kartasi,Kuryer
+500818,10158,2026-08-13 15:39:05,Delivered,Click,Kuryer
+500819,10069,2026-08-13 18:06:10,Cancelled,Payme,Topshirish punkti
+500820,10235,2026-08-14 11:00:08,Delivered,Click,Kuryer
+500821,10277,2026-08-14 15:47:04,Delivered,Click,Kuryer
+500822,10226,2026-08-14 16:19:00,Cancelled,Uzum Nasiya,Kuryer
+500823,10042,2026-08-14 19:34:10,Delivered,Click,Kuryer
+500824,10245,2026-08-14 21:35:25,delivered,Payme,Kuryer
+500825,10107,2026-08-15 08:48:30,Delivered,Click,Kuryer
+500826,10083,2026-08-15 15:21:24,Delivered,Naqd (kuryerga),Topshirish punkti
+500827,10062,2026-08-15 21:47:45,Delivered,Payme,Topshirish punkti
+500828,10192,2026-08-16 09:24:31,Delivered,Click,Topshirish punkti
+500829,10186,2026-08-16 10:31:57,Cancelled,Click,Kuryer
+500830,10174,2026-08-16 16:30:10,Returned,Click,Kuryer
+500831,10277,2026-08-17 09:11:30,Returned,Payme,Topshirish punkti
+500832,10299,2026-08-17 15:27:06,Cancelled,Click,Topshirish punkti
+500833,10202,17.08.2026,Delivered,Bank kartasi,Topshirish punkti
+500834,10023,2026-08-17 15:56:46,Delivered,Payme,Topshirish punkti
+500835,10083,2026-08-17 17:31:40,delivered,Click,Kuryer
+500836,10269,2026-08-17 19:06:35,Delivered,Payme,Kuryer
+500837,10161,2026-08-17 22:21:23,Cancelled,Click,Kuryer
+500838,10229,2026-08-18 14:58:18,CANCELLED,Bank kartasi,Kuryer
+500839,10141,2026-08-18 17:14:50,Delivered,Naqd (kuryerga),Kuryer
+500840,10107,2026-08-18 20:05:17,Delivered,Click,Kuryer
+500841,10105,2026-08-19 11:50:22,Delivered,Naqd (kuryerga),Kuryer
+500842,10268,2026-08-19 13:36:03,Cancelled,Uzum Nasiya,Topshirish punkti
+500843,10110,2026-08-19 19:36:53,Delivered,Click,Kuryer
+500844,10083,2026-08-20 11:09:41,Returned,Click,Kuryer
+500845,10183,2026-08-20 12:28:54,Cancelled,Click,Topshirish punkti
+500846,10072,2026-08-20 17:57:52,Delivered,Uzum Nasiya,Kuryer
+500847,10192,2026-08-20 18:44:47,Delivered,Payme,Kuryer
+500848,10077,2026-08-21 08:34:43,DELIVERED,Payme,Topshirish punkti
+500849,10186,2026-08-21 11:16:10,Delivered,Payme,Topshirish punkti
+500850,10222,2026-08-21 15:27:31,Cancelled ,Payme,Topshirish punkti
+500851,10115,2026-08-21 17:14:09,DELIVERED,Uzum Nasiya,Kuryer
+500852,10312,2026-08-21 22:47:14,Delivered,Naqd (kuryerga),Kuryer
+500853,10186,2026-08-22 09:38:21,Cancelled,Click,Topshirish punkti
+500854,10192,2026-08-22 14:07:01,Delivered,Click,Kuryer
+500855,10069,2026-08-22 16:22:26,Delivered,Payme,Topshirish punkti
+500856,10162,2026-08-22 17:34:49,Delivered,Click,Topshirish punkti
+500857,10161,2026-08-22 18:39:58,Delivered,Uzum Nasiya,Kuryer
+500858,10158,2026-08-23 13:11:43,Cancelled,,Topshirish punkti
+500859,10208,2026-08-23 19:25:41,Delivered,Payme,Kuryer
+500860,10018,2026-08-23 21:39:17,Delivered,Click,Topshirish punkti
+500861,10226,2026-08-23 23:41:52,Delivered,Uzum Nasiya,Topshirish punkti
+500862,10304,2026-08-24 08:48:52,Delivered,Click,Kuryer
+500863,10197,2026-08-24 12:28:36,Delivered ,Click,Kuryer
+500864,10237,2026-08-24 13:04:04,Delivered,Payme,Topshirish punkti
+500865,10083,2026-08-24 22:08:00,Delivered,Payme,Kuryer
+500866,10129,2026-08-24 23:34:04,Cancelled,Bank kartasi,Topshirish punkti
+500867,10021,2026-08-25 08:58:11,Delivered,Payme,Kuryer
+500868,10083,2026-08-25 08:58:36,Delivered ,Naqd (kuryerga),Topshirish punkti
+500869,10009,2026-08-25 09:15:58,Delivered,Uzum Nasiya,Kuryer
+500870,10001,2026-08-25 14:04:55,Returned,Payme,Topshirish punkti
+500871,10072,2026-08-26 11:53:40,Delivered,Payme,Kuryer
+500872,10139,2026-08-26 12:17:49,Delivered,Click,Kuryer
+500873,10268,2026-08-26 14:55:43,Delivered,Naqd (kuryerga),Kuryer
+500874,10099,2026-08-26 18:39:47,Cancelled,Payme,Topshirish punkti
+500875,10299,2026-08-26 21:27:02,cancelled,Payme,Topshirish punkti
+500876,10158,2026-08-27 19:49:19,Delivered,Click,Topshirish punkti
+500877,10038,2026-08-28 09:38:20,Delivered,Payme,Kuryer
+500878,10211,2026-08-28 15:21:14,Delivered,Payme,Kuryer
+500879,10161,2026-08-28 23:11:03,Delivered,Naqd (kuryerga),Kuryer
+500880,10277,2026-08-28 23:20:27,Delivered,Naqd (kuryerga),Kuryer
+500881,10119,2026-08-28 23:41:29,Returned,Uzum Nasiya,Topshirish punkti
+500882,10011,2026-08-29 10:30:11,Delivered,Payme,Kuryer
+500883,10261,2026-08-29 12:52:01,Delivered,Bank kartasi,Topshirish punkti
+500884,10161,2026-08-29 14:13:28,cancelled,Payme,Kuryer
+500885,10011,2026-08-29 15:25:55,cancelled,Payme,Topshirish punkti
+500886,10320,2026-08-29 16:40:27,Delivered,Payme,Kuryer
+500887,10192,2026-08-29 16:42:43,Delivered,Bank kartasi,Kuryer
+500888,10269,2026-08-29 18:40:30,Delivered,Click,Topshirish punkti
+500889,10174,2026-08-29 20:06:23,Delivered,Payme,Kuryer
+500890,10195,2026-08-29 20:21:13,Cancelled,Payme,Kuryer
+500891,10088,2026-08-29 21:02:21,Delivered,Payme,Topshirish punkti
+500892,10161,2026-08-29 21:26:35,Delivered,Payme,Topshirish punkti
+500893,10192,2026-08-30 08:02:31,Cancelled,Payme,Kuryer
+500894,10011,2026-08-30 10:11:16,Delivered,Uzum Nasiya,Topshirish punkti
+500895,10127,2026-08-30 10:13:22,Delivered,Payme,Kuryer
+500896,10192,2026-08-30 11:58:11,Delivered,Uzum Nasiya,Kuryer
+500897,10128,2026-08-30 21:14:42,Delivered,Uzum Nasiya,Topshirish punkti
+500898,10311,2026-08-30 22:21:47,Delivered,Payme,Topshirish punkti
+500899,10082,2026-08-30 22:22:12,Delivered,Naqd (kuryerga),Kuryer
+500900,10186,2026-08-30 23:29:04,Delivered,Click,Topshirish punkti
+500901,10192,2026-08-31 18:16:22,Delivered,Payme,Kuryer
+500902,10095,2026-08-31 19:25:11,Delivered,Payme,Kuryer
+500903,10193,2026-08-31 19:50:26,Delivered,Click,Kuryer
+500904,10213,2026-08-31 19:58:01,Delivered,Click,Topshirish punkti
+500905,10158,2026-08-31 19:58:07,Delivered ,Payme,Kuryer
+500906,10083,2026-09-01 13:57:32,Canceled,Click,Kuryer
+500907,10083,2026-09-01 14:03:56,Delivered,Click,Kuryer
+500908,10011,2026-09-01 14:47:30,Cancelled,Naqd (kuryerga),Kuryer
+500909,10011,2026-09-01 23:20:27,Delivered,Click,Kuryer
+500910,10107,2026-09-01 23:21:19,DELIVERED,Bank kartasi,Kuryer
+500911,10225,2026-09-02 13:47:33,Cancelled,Click,Topshirish punkti
+500912,10044,2026-09-02 15:00:27,Delivered,Payme,Kuryer
+500913,10195,2026-09-02 17:15:59,cancelled,Uzum Nasiya,Kuryer
+500914,10205,2026-09-02 18:23:52,Delivered,BANK KARTASI,Kuryer
+500915,10032,2026-09-02 20:33:18,delivered,Click,Kuryer
+500916,10083,2026-09-03 10:05:27,Delivered,Click,Kuryer
+500917,10202,2026-09-03 13:53:20,Delivered,Naqd (kuryerga),Kuryer
+500918,10124,2026-09-03 20:19:05,Delivered,Bank kartasi,Topshirish punkti
+500919,10144,2026-09-03 20:35:58,Delivered,Payme,Kuryer
+500920,10260,2026-09-03 21:52:13,Delivered,Click,Kuryer
+500921,10145,2026-09-03 23:24:23,Cancelled,Click,Topshirish punkti
+500922,10196,2026-09-04 09:26:56,Delivered,Click,Topshirish punkti
+500923,10094,2026-09-04 11:09:29,Delivered,Payme,Kuryer
+500924,10129,2026-09-04 12:55:53,DELIVERED,Uzum Nasiya,Topshirish punkti
+500925,10264,2026-09-04 19:43:55,Returned,Uzum Nasiya,Kuryer
+500926,10024,2026-09-04 19:44:20,Cancelled,Uzum Nasiya,Kuryer
+500927,10195,2026-09-05 16:25:45,Delivered,Uzum Nasiya,Kuryer
+500928,10107,2026-09-05 18:20:08,RETURNED,Click,Kuryer
+500929,10195,2026-09-05 19:21:32,Delivered,Payme,Topshirish punkti
+500930,10044,2026-09-05 21:13:38,Delivered,Click,Kuryer
+500931,10104,2026-09-05 22:06:49,Returned,Payme,Kuryer
+500932,10184,2026-09-05 22:18:41,Returned,Uzum Nasiya,Kuryer
+500933,10317,2026-09-06 08:56:08,Cancelled,Bank kartasi,Kuryer
+500934,10244,2026-09-06 09:43:46,Delivered,Bank kartasi,Topshirish punkti
+500935,10320,2026-09-06 10:15:23,Cancelled,Payme,Kuryer
+500936,10083,2026-09-06 19:53:20,Cancelled,Payme,Topshirish punkti
+500937,10006,2026-09-06 22:24:57,Delivered,Payme,Topshirish punkti
+500938,10054,2026-09-07 08:08:36,Delivered,Click,Kuryer
+500939,10034,2026-09-07 08:11:17,Delivered,Bank kartasi,Topshirish punkti
+500940,10207,2026-09-07 09:45:34,Cancelled,Click,Kuryer
+500941,10301,2026-09-07 11:36:21,Delivered,Naqd (kuryerga),Kuryer
+500942,10098,2026-09-07 13:48:26,delivered,Uzum Nasiya,Kuryer
+500943,10172,2026-09-07 14:21:50,Delivered,Naqd (kuryerga),Topshirish punkti
+500944,10311,2026-09-07 15:10:41,Delivered,Payme,Topshirish punkti
+500945,10083,2026-09-07 18:02:21,Delivered,Payme,Kuryer
+500946,10225,2026-09-07 23:22:37,Delivered,Naqd (kuryerga),Kuryer
+500947,10077,2026-09-08 13:40:00,Cancelled,Click,Kuryer
+500948,10153,2026-09-08 16:07:40,Cancelled,Payme,Topshirish punkti
+500949,10162,2026-09-09 13:19:22,Delivered,Payme,Kuryer
+500950,10132,2026-09-09 16:34:09,Delivered,Click,Kuryer
+500951,10141,2026-09-09 16:58:13,Delivered,Bank kartasi,Topshirish punkti
+500952,10255,2026-09-09 17:20:15,Delivered,Payme,Topshirish punkti
+500953,10023,2026-09-09 17:26:19,Cancelled,Click,Topshirish punkti
+500954,10198,2026-09-09 20:34:15,Delivered,Payme,Kuryer
+500955,10172,2026-09-09 21:48:00,Delivered,Click,Kuryer
+500956,10066,2026-09-09 22:42:13,Delivered ,Bank kartasi,Topshirish punkti
+500957,10077,2026-09-10 10:43:58,Delivered,Click,Topshirish punkti
+500958,10264,2026-09-10 14:48:55,Delivered ,Click,Topshirish punkti
+500959,10225,2026-09-10 18:22:43,DELIVERED,Payme,Topshirish punkti
+500960,10186,2026-09-10 19:25:04,Delivered,Payme,Kuryer
+500961,10143,2026-09-10 19:44:38,Delivered,Bank kartasi,Kuryer
+500962,10173,2026-09-10 20:22:25,Delivered,Uzum Nasiya,Topshirish punkti
+500963,10247,2026-09-10 22:33:26,Delivered,Payme,Topshirish punkti
+500964,10190,2026-09-11 08:40:08,Delivered,Payme,Kuryer
+500965,10257,2026-09-11 10:23:34,delivered,payme,Topshirish punkti
+500966,10196,2026-09-11 15:08:28,Delivered,Payme,Kuryer
+500967,10184,2026-09-11 15:39:54,Delivered,Naqd (kuryerga),Kuryer
+500968,10288,2026-09-11 18:09:53,Delivered,Click,Kuryer
+500969,10076,2026-09-12 10:17:14,Delivered,payme,Topshirish punkti
+500970,10073,2026-09-12 13:09:11,Delivered,Payme,Topshirish punkti
+500971,10248,2026-09-12 13:40:34,Cancelled,click,Topshirish punkti
+500972,10182,2026-09-12 13:45:16,Returned,Naqd (kuryerga),Kuryer
+500973,10162,2026-09-12 19:48:04,Delivered,Bank kartasi,Kuryer
+500974,10024,2026-09-12 21:59:46,Delivered,Payme,Topshirish punkti
+500975,10039,2026-09-13 13:01:31,DELIVERED,Uzum Nasiya,Kuryer
+500976,10196,2026-09-13 20:26:37,Returned ,click,Kuryer
+500977,10003,2026-09-13 21:21:54,Returned,Payme,Kuryer
+500978,10052,2026-09-13 22:28:50,Delivered,Payme,Kuryer
+500979,10135,13.09.2026,Delivered,Uzum Nasiya,Kuryer
+500980,10099,2026-09-14 20:52:53,Delivered,Payme,Kuryer
+500981,10184,2026-09-14 21:20:45,Delivered,Payme,Topshirish punkti
+500982,10277,2026-09-14 23:36:24,Cancelled,Payme,Topshirish punkti
+500983,10062,2026-09-15 09:10:39,Delivered,Payme,Kuryer
+500984,10174,2026-09-15 11:50:44,Delivered,Click,Topshirish punkti
+500985,10068,2026-09-15 18:30:54,Returned,BANK KARTASI,Kuryer
+500986,10211,2026-09-15 18:46:40,Delivered,Click,Kuryer
+500987,10066,2026-09-15 20:33:51,Delivered,Uzum Nasiya,Topshirish punkti
+500988,10072,2026-09-16 12:27:45,Returned,Uzum Nasiya,Topshirish punkti
+500989,10162,2026-09-17 08:29:26,Delivered,Payme,Kuryer
+500990,10083,17.09.2026,Delivered,Click,Kuryer
+500991,10247,2026-09-17 12:46:58,Delivered,Payme,Kuryer
+500992,10192,2026-09-17 12:57:55,Returned,Naqd (kuryerga),Kuryer
+500993,10067,2026-09-17 13:12:24,Delivered,Bank kartasi,Kuryer
+500994,10028,2026-09-17 19:16:27,Delivered,Click,Topshirish punkti
+500995,10192,2026-09-17 20:47:09,Delivered,Click,Topshirish punkti
+500996,10294,2026-09-17 21:04:32,Delivered,Naqd (kuryerga),Kuryer
+500997,10044,2026-09-17 22:06:25,DELIVERED,Payme,Kuryer
+500998,10093,2026-09-17 22:38:44,Delivered ,Payme,Kuryer
+500999,10145,2026-09-17 23:07:39,Delivered,Click,Kuryer
+501000,10157,2026-09-18 10:26:02,Returned,Click,Topshirish punkti
+501001,10028,2026-09-18 10:41:04,Delivered,Click,Kuryer
+501002,10030,2026-09-18 11:17:35,Delivered,Payme,Kuryer
+501003,10192,2026-09-18 14:09:51,Canceled,Click,Topshirish punkti
+501004,10317,2026-09-18 15:50:13,Returned,Payme,Topshirish punkti
+501005,10264,2026-09-18 18:21:17,Cancelled,Payme,Topshirish punkti
+501006,10069,2026-09-18 19:55:11,Delivered,NAQD (KURYERGA),Topshirish punkti
+501007,10132,2026-09-19 11:02:28,Cancelled,Click,Topshirish punkti
+501008,10264,2026-09-19 12:45:05,Delivered,Naqd (kuryerga),Kuryer
+501009,10019,2026-09-19 15:04:00,Delivered,Click,Kuryer
+501010,10296,2026-09-19 20:23:15,Delivered,Click,Kuryer
+501011,10184,2026-09-19 20:56:22,Delivered ,Naqd (kuryerga),Kuryer
+501012,10304,2026-09-20 08:38:39,Cancelled,Click,Kuryer
+501013,10068,2026-09-20 09:35:07,Returned,Click,Kuryer
+501014,10225,2026-09-20 11:14:09,Returned,Click,Kuryer
+501015,10129,2026-09-20 15:06:25,Delivered,Click,Topshirish punkti
+501016,10131,2026-09-20 16:57:24,Delivered,Uzum Nasiya,Kuryer
+501017,10051,2026-09-21 11:08:43,Delivered,Uzum Nasiya,Kuryer
+501018,10156,2026-09-21 11:51:39,Delivered,Click,Kuryer
+501019,10158,2026-09-21 14:26:30,Delivered,Payme,Topshirish punkti
+501020,10162,2026-09-21 16:47:44,Delivered ,Naqd (kuryerga),Kuryer
+501021,10135,2026-09-21 16:51:16,Delivered,Payme,Kuryer
+501022,10011,2026-09-21 17:34:22,Returned,Click,Topshirish punkti
+501023,10192,2026-09-22 08:07:42,Delivered,Naqd (kuryerga),Topshirish punkti
+501024,10085,2026-09-22 16:05:46,Delivered,Uzum Nasiya,Topshirish punkti
+501025,10164,2026-09-22 17:27:47,Cancelled,Click,Kuryer
+501026,10044,2026-09-22 19:28:49,Delivered,Payme,Kuryer
+501027,10158,2026-09-22 22:11:00,Returned,Click,Kuryer
+501028,10028,2026-09-23 09:58:13,Delivered,Naqd (kuryerga),Kuryer
+501029,10083,2026-09-23 16:09:09,Delivered,Naqd (kuryerga),Topshirish punkti
+501030,10083,2026-09-23 20:45:21,Delivered,Payme,Topshirish punkti
+501031,10260,2026-09-24 11:42:33,Returned,Payme,Topshirish punkti
+501032,10205,2026-09-24 13:28:58,Delivered,Payme,Topshirish punkti
+501033,10226,2026-09-24 15:48:21,Delivered,Payme,Kuryer
+501034,10044,2026-09-24 17:50:24,Delivered,payme,Topshirish punkti
+501035,10195,2026-09-24 20:31:26,Delivered,Naqd (kuryerga),Kuryer
+501036,10013,2026-09-24 23:38:02,Delivered,Click,Kuryer
+501037,10073,2026-09-24 23:38:34,Delivered,Bank kartasi,Topshirish punkti
+501038,10264,2026-09-25 10:35:55,Delivered,Payme,Kuryer
+501039,10234,2026-09-25 14:00:07,Delivered,Payme,Kuryer
+501040,10202,2026-09-25 15:48:06,Delivered,Click,Topshirish punkti
+501041,10305,2026-09-25 17:02:53,Delivered,Naqd (kuryerga),Kuryer
+501042,10007,2026-09-25 17:32:24,Cancelled,Click,Topshirish punkti
+501043,10155,2026-09-25 20:47:08,Delivered,Click,Kuryer
+501044,10126,2026-09-25 21:15:26,Delivered,Uzum Nasiya,Topshirish punkti
+501045,10277,2026-09-26 09:11:56,Delivered,Click,Topshirish punkti
+501046,10097,2026-09-26 11:40:18,Delivered,Uzum Nasiya,Topshirish punkti
+501047,10034,2026-09-26 15:49:51,Delivered,Payme,Kuryer
+501048,10202,2026-09-26 16:12:21,Delivered,payme,Kuryer
+501049,10312,2026-09-26 17:07:13,Delivered,Click,Kuryer
+501050,10132,2026-09-26 22:47:56,Canceled,Click,Kuryer
+501051,10032,2026-09-27 08:08:25,Delivered,Click,Kuryer
+501052,10083,2026-09-27 12:29:04,Returned,Click,Kuryer
+501053,10051,2026-09-27 17:36:03,Delivered,Uzum Nasiya,Kuryer
+501054,10073,2026-09-27 19:13:43,Cancelled,Naqd (kuryerga),Kuryer
+501055,10083,2026-09-27 19:52:13,Cancelled,Naqd (kuryerga),Topshirish punkti
+501056,10134,2026-09-27 20:15:36,Delivered,,Topshirish punkti
+501057,10260,2026-09-28 10:24:53,Delivered,Uzum Nasiya,Kuryer
+501058,10267,2026-09-28 19:47:43,Delivered,payme,Kuryer
+501059,10139,2026-09-28 20:02:05,Delivered,Payme,Topshirish punkti
+501060,10279,2026-09-28 20:38:55,Delivered,,Topshirish punkti
+501061,10011,2026-09-28 23:33:07,Delivered,Click,Kuryer
+501062,10129,2026-09-29 14:05:53,Delivered,Uzum Nasiya,Topshirish punkti
+501063,10309,2026-09-29 14:48:36,Delivered,Payme,Kuryer
+501064,10094,2026-09-29 15:56:31,Delivered,Click,Kuryer
+501065,10072,2026-09-29 18:18:02,Delivered,Click,Kuryer
+501066,10011,2026-09-29 19:40:32,Cancelled,Uzum Nasiya,Topshirish punkti
+501067,10011,2026-09-29 20:06:31,Delivered,Payme,Kuryer
+501068,10268,2026-09-29 22:31:44,Returned,Bank kartasi,Kuryer
+501069,10044,2026-09-30 11:52:49,Delivered,Click,Kuryer
+501070,10062,2026-09-30 16:39:20,Delivered,Bank kartasi,Topshirish punkti
+501071,10152,2026-10-01 08:54:35,Returned,Naqd (kuryerga),Kuryer
+501072,10239,2026-10-01 17:51:24,Delivered,Naqd (kuryerga),Kuryer
+501073,10069,2026-10-02 09:22:19,Delivered,Uzum Nasiya,Kuryer
+501074,10030,2026-10-02 09:52:47,delivered,Naqd (kuryerga),Kuryer
+501075,10118,2026-10-02 10:01:07,Canceled,Click,Topshirish punkti
+501076,10219,2026-10-02 10:35:01,Delivered,Click,Kuryer
+501077,10059,2026-10-02 13:38:33,Delivered,Payme,Topshirish punkti
+501078,10119,2026-10-02 15:08:51,Delivered,Naqd (kuryerga),Kuryer
+501079,10139,2026-10-02 17:16:15,Delivered,Uzum Nasiya,Kuryer
+501080,10306,2026-10-02 18:52:16,returned,Click,Kuryer
+501081,10293,2026-10-02 23:14:38,Delivered ,Click,Kuryer
+501082,10233,2026-10-03 17:48:18,Delivered,Payme,Topshirish punkti
+501083,10220,2026-10-03 19:48:01,Cancelled,Payme,Topshirish punkti
+501084,10026,2026-10-04 08:19:59,Cancelled,Payme,Kuryer
+501085,10083,2026-10-05 12:28:57,cancelled,Click,Topshirish punkti
+501086,10125,2026-10-05 14:25:12,Delivered,Click,Topshirish punkti
+501087,10296,2026-10-05 14:48:16,Delivered,Click,Topshirish punkti
+501088,10264,2026-10-05 16:00:56,Delivered,payme,Topshirish punkti
+501089,10063,2026-10-05 17:54:23,Delivered,Payme,Kuryer
+501090,10201,2026-10-05 23:39:38,Delivered,Naqd (kuryerga),Topshirish punkti
+501091,10192,2026-10-06 10:45:03,Canceled,Click,Topshirish punkti
+501092,10112,2026-10-06 11:39:44,Delivered,Click,Topshirish punkti
+501093,10300,2026-10-06 15:04:17,Delivered,Naqd (kuryerga),Kuryer
+501094,10025,2026-10-07 10:32:04,Delivered,Payme,Kuryer
+501095,10174,2026-10-07 14:20:50,Delivered,Bank kartasi,Kuryer
+501096,10034,2026-10-07 14:58:44,Delivered,Click,Kuryer
+501097,10073,2026-10-08 09:25:26,Cancelled,Naqd (kuryerga),Kuryer
+501098,10174,2026-10-08 12:16:38,Delivered,Payme,Topshirish punkti
+501099,10104,2026-10-08 16:48:47,Delivered,Naqd (kuryerga),Kuryer
+501100,10030,2026-10-08 19:19:58,Delivered,Bank kartasi,Kuryer
+501101,10192,2026-10-08 21:04:50,Delivered,Bank kartasi,Kuryer
+501102,10129,2026-10-09 14:27:29,Delivered,Bank kartasi,Kuryer
+501103,10066,2026-10-09 21:55:34,Delivered,Payme,Kuryer
+501104,10192,2026-10-10 08:52:15,Delivered,Click,Kuryer
+501105,10148,2026-10-10 12:03:31,Delivered,Naqd (kuryerga),Kuryer
+501106,10003,2026-10-10 13:01:09,DELIVERED,Payme,Kuryer
+501107,10188,2026-10-10 19:48:42,Delivered,Click,Kuryer
+501108,10011,2026-10-11 15:17:40,returned,Bank kartasi,Topshirish punkti
+501109,10037,2026-10-11 22:54:10,Delivered,Bank kartasi,Kuryer
+501110,10299,2026-10-12 08:50:52,Delivered,Uzum Nasiya,Kuryer
+501111,10186,2026-10-12 10:41:22,Delivered,Click,Topshirish punkti
+501112,10192,2026-10-12 11:33:55,Delivered,Click,Topshirish punkti
+501113,10279,12.10.2026,Delivered,Payme,Kuryer
+501114,10107,2026-10-12 19:14:28,Delivered,Uzum Nasiya,Topshirish punkti
+501115,10255,2026-10-12 23:46:02,Delivered,Click,Kuryer
+501116,10192,2026-10-13 22:59:47,Cancelled,Payme,Kuryer
+501117,10265,2026-10-14 18:10:05,Delivered,Click,Kuryer
+501118,10196,2026-10-15 13:00:09,Delivered,Click,Kuryer
+501119,10275,2026-10-15 14:18:07,Delivered,Click,Kuryer
+501120,10147,2026-10-15 20:39:58,Returned,Naqd (kuryerga),Kuryer
+501121,10219,2026-10-16 10:26:13,Delivered,Payme,Kuryer
+501122,10072,2026-10-16 18:16:01,Cancelled,Payme,Topshirish punkti
+501123,10195,2026-10-16 19:27:33,Delivered ,Click,Topshirish punkti
+501124,10217,2026-10-16 22:37:48,Delivered,Payme,Kuryer
+501125,10021,2026-10-17 18:10:16,Delivered,Click,Kuryer
+501126,10299,2026-10-18 10:09:14,Returned,Uzum Nasiya,Kuryer
+501127,10033,2026-10-18 13:37:01,Delivered,Click,Kuryer
+501128,10208,2026-10-18 15:37:27,Delivered,Bank kartasi,Topshirish punkti
+501129,10012,2026-10-18 18:07:09,Delivered,Uzum Nasiya,Kuryer
+501130,10020,2026-10-19 08:12:52,Delivered,Click,Kuryer
+501131,10242,2026-10-19 09:57:57,Delivered,Payme,Kuryer
+501132,10051,2026-10-19 13:03:54,Canceled,Click,Kuryer
+501133,10225,2026-10-19 14:47:58,Delivered,Naqd (kuryerga),Kuryer
+501134,10272,2026-10-19 17:34:47,Delivered,Payme,Topshirish punkti
+501135,10186,2026-10-19 20:35:16,Delivered,Payme,Kuryer
+501136,10195,2026-10-20 08:04:17,Delivered,Payme,Topshirish punkti
+501137,10008,2026-10-20 09:02:06,Delivered,Naqd (kuryerga),Kuryer
+501138,10161,2026-10-20 11:51:22,Delivered,Bank kartasi,Topshirish punkti
+501139,10119,2026-10-20 18:40:35,DELIVERED,UZUM NASIYA,Topshirish punkti
+501140,10219,2026-10-20 20:58:06,Delivered,Payme,Kuryer
+501141,10011,2026-10-21 10:06:23,Returned,UZUM NASIYA,Topshirish punkti
+501142,10192,2026-10-21 14:52:56,Delivered,Click,Topshirish punkti
+501143,10217,2026-10-21 16:18:04,Returned,,Kuryer
+501144,10125,2026-10-21 17:41:24,Cancelled,Click,Kuryer
+501145,10275,2026-10-21 19:10:53,DELIVERED,Naqd (kuryerga),Topshirish punkti
+501146,10062,2026-10-21 21:44:15,Delivered,Payme,Kuryer
+501147,10097,2026-10-21 23:50:57,Cancelled,Uzum Nasiya,Kuryer
+501148,10106,2026-10-22 17:14:15,DELIVERED,Payme,Kuryer
+501149,10230,2026-10-22 20:29:41,Delivered,Naqd (kuryerga),Kuryer
+501150,10320,2026-10-22 21:05:26,delivered,Click,Topshirish punkti
+501151,10191,2026-10-22 23:52:59,Cancelled,Click,Kuryer
+501152,10192,2026-10-23 11:06:46,Delivered,Payme,Kuryer
+501153,10152,2026-10-23 13:22:58,Delivered,Payme,Topshirish punkti
+501154,10138,2026-10-23 21:21:35,Returned,Click,Kuryer
+501155,10189,2026-10-24 09:23:31,Delivered,Bank kartasi,Kuryer
+501156,10075,2026-10-24 09:54:18,Delivered,Naqd (kuryerga),Kuryer
+501157,10121,2026-10-24 12:00:58,Delivered ,Click,Kuryer
+501158,10019,2026-10-24 14:50:28,Delivered,Naqd (kuryerga),Topshirish punkti
+501159,10155,2026-10-24 14:53:30,Delivered,Click,Kuryer
+501160,10019,2026-10-24 17:05:45,Delivered,Click,Kuryer
+501161,10082,2026-10-24 20:50:00,Delivered,Click,Kuryer
+501162,10304,2026-10-24 23:11:50,Delivered,Bank kartasi,Topshirish punkti
+501163,10083,2026-10-25 15:41:51,Delivered,Payme,Kuryer
+501164,10161,2026-10-25 16:42:12,CANCELLED,Click,Kuryer
+501165,10118,2026-10-25 21:01:11,Returned,Naqd (kuryerga),Kuryer
+501166,10132,2026-10-25 23:45:01,Processing,Bank kartasi,Topshirish punkti
+501167,10279,2026-10-26 16:13:11,Processing,NAQD (KURYERGA),Kuryer
+501168,10033,2026-10-26 20:42:06,Processing,Click,Topshirish punkti
+501169,10202,27.10.2026,Delivered,Uzum Nasiya,Topshirish punkti
+501170,10192,2026-10-27 09:25:23,Processing,NAQD (KURYERGA),Kuryer
+501171,10185,2026-10-27 10:35:48,Delivered,Click,Topshirish punkti
+501172,10239,2026-10-27 18:36:14,Delivered,Payme,Kuryer
+501173,10169,2026-10-27 22:23:00,Delivered,Click,Kuryer
+501174,10311,2026-10-28 10:39:28,Delivered,Payme,Kuryer
+501175,10158,2026-10-28 12:11:23,Delivered,Payme,Kuryer
+501176,10111,2026-10-28 12:36:22,Returned,Bank kartasi,Kuryer
+501177,10205,2026-10-28 14:56:49,Processing,Naqd (kuryerga),Kuryer
+501178,10028,2026-10-28 15:52:02,Processing,Click,Topshirish punkti
+501179,10035,2026-10-28 17:18:39,Delivered,Bank kartasi,Topshirish punkti
+501180,10062,2026-10-28 19:54:33,Processing,Uzum Nasiya,Kuryer
+501181,10083,2026-10-28 21:27:03,Cancelled,payme,Kuryer
+501182,10151,2026-10-28 23:15:50,Delivered,Payme,Topshirish punkti
+501183,10218,2026-10-29 10:35:16,Delivered,Uzum Nasiya,Kuryer
+501184,10153,2026-10-30 08:46:45,Delivered,Uzum Nasiya,Kuryer
+501185,10219,2026-10-30 09:15:50,Processing,Naqd (kuryerga),Topshirish punkti
+501186,10226,2026-10-30 11:06:06,Processing,Click,Topshirish punkti
+501187,10219,2026-10-30 14:25:44,Delivered,Click,Topshirish punkti
+501188,10013,2026-10-30 21:00:01,Processing,Click,Topshirish punkti
+501189,10070,2026-10-30 21:40:54,Delivered,Payme,Topshirish punkti
+501190,10165,2026-10-31 08:11:01,Returned,click,Topshirish punkti
+501191,10037,2026-10-31 09:10:27,Delivered,Bank kartasi,Kuryer
+501192,10128,2026-10-31 09:11:18,DELIVERED,Payme,Kuryer
+501193,10013,2026-10-31 10:57:25,Processing,Click,Kuryer
+501194,10205,2026-10-31 11:01:30,Delivered,Naqd (kuryerga),Kuryer
+501195,10062,2026-10-31 12:22:43,Returned,Naqd (kuryerga),Kuryer
+501196,10033,2026-10-31 12:54:19,Processing,Payme,Topshirish punkti
+501197,10192,2026-10-31 15:19:43,Processing,Uzum Nasiya,Kuryer
+501198,10158,2026-10-31 16:16:32,Processing,Payme,Topshirish punkti
+501199,10083,2026-10-31 18:27:24,Delivered,Payme,Topshirish punkti
+501200,10237,2026-10-31 19:18:22,Cancelled,Payme,Topshirish punkti

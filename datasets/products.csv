@@ -1,0 +1,66 @@
+product_id,product_name,category,brand,price,stock_qty,seller_id
+1001,Samsung Galaxy A15 128GB smartfon,Elektronika,Samsung,2350000,131,2
+1002,Xiaomi Redmi Note 13 256GB smartfon,Elektronika,Xiaomi,2890000,87,2
+1003,Apple iPhone 13 128GB smartfon,Elektronika,Apple,6490000,404,2
+1004,Realme C55 128GB smartfon,Elektronika,Realme,1990000,379,11
+1005,Apple AirPods 3 quloqchin ,Elektronika,Apple,1950000,115,11
+1006,Xiaomi Redmi Buds 5 quloqchin,Elektronika,Xiaomi,390000,358,1
+1007,Xiaomi Smart Band 8 fitnes bilaklik,Elektronika,Xiaomi,429000,108,1
+1008,JBL Tune 510BT simsiz quloqchin,Elektronika,JBL,450000,66,1
+1009,Anker PowerCore 10000 powerbank,Elektronika,Anker,320000,177,11
+1010,Lenovo IdeaPad 3 15 noutbuk,Elektronika,Lenovo,6200000,200,1
+1011,HP 15s noutbuk,Elektronika,HP,5800000,243,1
+1012,Logitech M170 simsiz sichqoncha,Elektronika,Logitech,120000,48,1
+1013,Samsung 25W tez zaryadlash adapteri,Elektronika,Samsung,150000,427,11
+1014,Baseus USB-C kabel 1m,Elektronika,Baseus,55000,29,11
+1015,Samsung Galaxy Tab A9 planshet,Elektronika,Samsung,2300000,132,2
+1016,Artel 43 dyuym Smart TV,Maishiy texnika,,3990000,350,3
+1017,Samsung 50 dyuym Crystal UHD televizor,maishiy texnika,Samsung,6100000,43,3
+1018,Artel changyutgich 2000W,Maishiy texnika,Artel,1050000,306,3
+1019,Xiaomi Robot Vacuum E10 robot-changyutgich,Maishiy texnika,Xiaomi,2450000,12,3
+1020,Philips havo friturnitsasi 4.1L,Maishiy texnika,Philips,1350000,180,3
+1021,Redmond multivarka 5L ,Maishiy texnika,Redmond,780000,429,3
+1022,Tefal bug'li dazmol,Maishiy texnika,Tefal,460000,92,3
+1023,Samsung MS23 mikroto'lqinli pech,Maishiy texnika,Samsung,1690000,251,3
+1024,Artel kir yuvish mashinasi 6kg,Maishiy texnika,Artel,3200000,57,3
+1025,Moulinex blender,Maishiy texnika,Moulinex,540000,237,3
+1026,Erkaklar oversize futbolkasi,Kiyim,LC Waikiki,119000,337,5
+1027,Ayollar yozgi ko'ylagi,KIYIM,Defacto,189000,105,5
+1028,Erkaklar jinsi shimi,Kiyim,,349000,266,6
+1029,Ayollar qishki kurtkasi,Kiyim,Koton,690000,133,5
+1030,Erkaklar qishki kurtkasi,KIYIM,Colin's,790000,52,6
+1031,Bolalar sport kostyumi ,Kiyim,,159000,365,6
+1032,Ayollar hijob shoyi,Kiyim,Mavi,95000,434,6
+1033,Nike Revolution 6 yugurish krossovkasi,Poyabzal,Nike,690000,335,8
+1034,Adidas Duramo SL krossovka,Poyabzal,Adidas,640000,136,8
+1035,Puma Smash v2 krossovka,Poyabzal,Puma,590000,176,8
+1036,Skechers Go Walk poyabzal,Poyabzal,Skechers,720000,247,8
+1037,Crocs Classic Clog shippak,Poyabzal,Crocs,520000,244,8
+1038,Ayollar qishki botinkasi,Poyabzal,Kapika,460000,192,8
+1039,Adidas Tiro futbol to'pi,Sport,Adidas,290000,441,7
+1040,Hantel to'plami 10kg,Sport,Torneo,280000,469,7
+1041,Yoga gilami 6mm,sport,Kettler,120000,304,7
+1042,Nike Brasilia sport sumkasi,sport,,340000,118,7
+1043,Sakrash arqoni,Sport,Torneo,35000,342,7
+1044,Maybelline Lash Sensational tush,Go'zallik,Maybelline,140000,365,9
+1045,L'Oreal Elseve shampun 400ml ,go'zallik,L'Oreal,65000,363,9
+1046,Nivea Soft krem 200ml,Go'zallik,,48000,64,9
+1047,Garnier micellar suv 400ml,Go'zallik,Garnier,85000,381,9
+1048,Dove dush geli 250ml,Go'zallik,Dove,55000,321,9
+1049,Xiaomi elektr tish cho'tkasi,Go'zallik,Xiaomi,320000,60,9
+1050,Gillette Fusion ustara,Go'zallik,Gillette,150000,219,9
+1051,Philips soch quritgich,Go'zallik,Philips,380000,179,9
+1052,LEGO City konstruktor,Bolalar uchun,LEGO,590000,65,10
+1053,Pampers Active Baby 4 (90 dona),Bolalar uchun,Pampers,280000,214,10
+1054,Huggies Elite Soft 3 (80 dona),Bolalar uchun,Huggies,265000,266,10
+1055,Barbie qo'g'irchoq,Bolalar uchun,Barbie,210000,199,10
+1056,Hot Wheels mashinalar to'plami,Bolalar uchun,Hot Wheels,85000,3,10
+1057,Chicco emizikli shisha 250ml,Bolalar uchun,Chicco,95000,176,10
+1058,Tefal tova 28sm,Uy-ro'zg'or,Tefal,340000,71,4
+1059,Qozon 8 litr (cho'yan),Uy-ro'zg'or,Dastarxon,520000,282,12
+1060,Choyshab to'plami 2 kishilik,Uy-ro'zg'or,Karven,260000,27,4
+1061,Thermos termos 1L ,Uy-ro'zg'or,Thermos,190000,30,12
+1062,Luminarc idish to'plami 18 dona ,Uy-ro'zg'or,Luminarc,410000,73,4
+1063,Pichoqlar to'plami 6 dona,Uy-ro'zg'or,Zepter,230000,150,12
+1064,Yostiq ortopedik,Uy-ro'zg'or,Karven,150000,345,4
+1065,Dasturxon to'plami,Uy-ro'zg'or,Oila,85000,111,12
